@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T12:29:49.844Z",
+ "generated": "2026-12-19T12:37:52.760Z",
  "today": "2026-12-19",
  "repo": "josef-ami/mach-daemon",
  "settings": {
@@ -587,10 +587,12 @@
    "url": "https://github.com/josef-ami/mach-daemon/issues/35",
    "issueState": "open",
    "release": "v0.2",
-   "column": "backlog",
-   "why": [],
-   "docStatus": null,
-   "docBlock": null,
+   "column": "doing",
+   "why": [
+    "docs/15: part done"
+   ],
+   "docStatus": "Done 19 Dec except the app screens (need designs)",
+   "docBlock": "Clubs with club boards: database side (v0.2, built early): anyone starts or joins a club, the owner removes members, no club posts; club_boards = the boards filtered to members",
    "budget": 8,
    "hoursLeft": 8,
    "prs": [],
