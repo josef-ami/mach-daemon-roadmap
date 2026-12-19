@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T12:37:52.760Z",
+ "generated": "2026-12-19T13:31:58.481Z",
  "today": "2026-12-19",
  "repo": "josef-ami/mach-daemon",
  "settings": {
@@ -186,7 +186,7 @@
    "why": [
     "docs/15: part done"
    ],
-   "docStatus": "Done 19 Dec except the Supabase project, sign-in and the upload call (need the founder's account and a sign-in design)",
+   "docStatus": "Done 19 Dec; Supabase project live in Mumbai (ap-south-1, chosen by measured latency from Dhaka: ~40 ms vs Singapore ~53, Ireland ~170), all 6 migrations applied. Left: sign-in and the upload call in the app (sign-in needs a design)",
    "docBlock": "Backend (server/): schema, RLS, privacy-zone trimming, storage policies, tested on PostGIS; RunUpload on the phone side",
    "budget": 12,
    "hoursLeft": 12,
