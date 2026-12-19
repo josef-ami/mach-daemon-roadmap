@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T12:20:32.275Z",
+ "generated": "2026-12-19T12:29:49.844Z",
  "today": "2026-12-19",
  "repo": "josef-ami/mach-daemon",
  "settings": {
@@ -497,10 +497,12 @@
    "url": "https://github.com/josef-ami/mach-daemon/issues/32",
    "issueState": "open",
    "release": "v0.2",
-   "column": "backlog",
-   "why": [],
-   "docStatus": null,
-   "docBlock": null,
+   "column": "doing",
+   "why": [
+    "docs/15: part done"
+   ],
+   "docStatus": "Done 19 Dec except the app screens (need designs)",
+   "docBlock": "Follow + chronological feed, kudos, comments: database side (v0.2, built early): feed view (newest first, runs only), kudos (not on your own run), comments (no edits; author or the run's rider deletes), all as visible as their run",
    "budget": 6,
    "hoursLeft": 6,
    "prs": [],
@@ -525,10 +527,12 @@
    "url": "https://github.com/josef-ami/mach-daemon/issues/33",
    "issueState": "open",
    "release": "v0.2",
-   "column": "backlog",
-   "why": [],
-   "docStatus": null,
-   "docBlock": null,
+   "column": "doing",
+   "why": [
+    "docs/15: part done"
+   ],
+   "docStatus": "Done 19 Dec except the app screens (need designs)",
+   "docBlock": "Follow + chronological feed, kudos, comments: database side (v0.2, built early): feed view (newest first, runs only), kudos (not on your own run), comments (no edits; author or the run's rider deletes), all as visible as their run",
    "budget": 2,
    "hoursLeft": 2,
    "prs": [],
@@ -553,10 +557,12 @@
    "url": "https://github.com/josef-ami/mach-daemon/issues/34",
    "issueState": "open",
    "release": "v0.2",
-   "column": "backlog",
-   "why": [],
-   "docStatus": null,
-   "docBlock": null,
+   "column": "doing",
+   "why": [
+    "docs/15: part done"
+   ],
+   "docStatus": "Done 19 Dec except the app screens (need designs)",
+   "docBlock": "Follow + chronological feed, kudos, comments: database side (v0.2, built early): feed view (newest first, runs only), kudos (not on your own run), comments (no edits; author or the run's rider deletes), all as visible as their run",
    "budget": 3,
    "hoursLeft": 3,
    "prs": [],
