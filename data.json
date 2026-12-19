@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T18:00:16.916Z",
+ "generated": "2026-12-19T18:21:38.998Z",
  "today": "2026-12-20",
  "repo": "josef-ami/mach-daemon",
  "settings": {
@@ -963,9 +963,9 @@
    "late": false
   },
   {
-   "key": "Personal-best leaderboard (founder's request): per rider 0–60, 0–100, ¼ mile, peak accel, top speed, peak braking, peak lateral g and the Envelope score (default sort); filters by kind, class size, vehicle; every column sorts. Runs upload peak g + best g per direction; runs synced before send their row again. Own bottom-bar tab: Envelope · Leaderboard · START · Logbook · Garage",
+   "key": "Personal-best leaderboard (founder's request): per rider 0–60, 0–100, ¼ mile, peak accel, top speed, peak braking, peak lateral g and the Envelope score (default sort); filters by kind, class size, vehicle; every column sorts. Runs upload peak g + best g per direction; runs synced before send their row again. Own bottom-bar tab: Garage · Logbook · START · Envelope · Leaderboard",
    "number": null,
-   "title": "Personal-best leaderboard (founder's request): per rider 0–60, 0–100, ¼ mile, peak accel, top speed, peak braking, peak lateral g and the Envelope score (default sort); filters by kind, class size, vehicle; every column sorts. Runs upload peak g + best g per direction; runs synced before send their row again. Own bottom-bar tab: Envelope · Leaderboard · START · Logbook · Garage",
+   "title": "Personal-best leaderboard (founder's request): per rider 0–60, 0–100, ¼ mile, peak accel, top speed, peak braking, peak lateral g and the Envelope score (default sort); filters by kind, class size, vehicle; every column sorts. Runs upload peak g + best g per direction; runs synced before send their row again. Own bottom-bar tab: Garage · Logbook · START · Envelope · Leaderboard",
    "url": null,
    "release": null,
    "column": "done",
