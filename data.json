@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T17:33:47.535Z",
- "today": "2026-12-19",
+ "generated": "2026-12-19T18:00:16.916Z",
+ "today": "2026-12-20",
  "repo": "josef-ami/mach-daemon",
  "settings": {
   "tz": "Asia/Dhaka",
@@ -16,13 +16,9 @@
  "pace": {
   "hoursPerDay": 4.36,
   "hoursPerWeek": 30.5,
-  "windowStart": "2026-12-13",
+  "windowStart": "2026-12-14",
   "days": 7,
   "perDay": [
-   {
-    "date": "2026-12-13",
-    "hours": 0
-   },
    {
     "date": "2026-12-14",
     "hours": 0
@@ -46,6 +42,10 @@
    {
     "date": "2026-12-19",
     "hours": 30.5
+   },
+   {
+    "date": "2026-12-20",
+    "hours": 0
    }
   ],
   "credits": [
@@ -251,8 +251,8 @@
     "Week 2"
    ],
    "weekIndex": 1,
-   "forecastStart": "2026-12-19",
-   "forecastEnd": "2026-12-20",
+   "forecastStart": "2026-12-20",
+   "forecastEnd": "2026-12-21",
    "late": false
   },
   {
@@ -292,8 +292,8 @@
     "Week 3"
    ],
    "weekIndex": 2,
-   "forecastStart": "2026-12-19",
-   "forecastEnd": "2026-12-22",
+   "forecastStart": "2026-12-20",
+   "forecastEnd": "2026-12-23",
    "late": false
   },
   {
@@ -333,8 +333,8 @@
     "Week 3"
    ],
    "weekIndex": 2,
-   "forecastStart": "2026-12-21",
-   "forecastEnd": "2026-12-23",
+   "forecastStart": "2026-12-22",
+   "forecastEnd": "2026-12-24",
    "late": false
   },
   {
@@ -374,8 +374,8 @@
     "Week 3"
    ],
    "weekIndex": 2,
-   "forecastStart": "2026-12-22",
-   "forecastEnd": "2026-12-24",
+   "forecastStart": "2026-12-23",
+   "forecastEnd": "2026-12-25",
    "late": false
   },
   {
@@ -430,8 +430,8 @@
     "Week 4"
    ],
    "weekIndex": 3,
-   "forecastStart": "2026-12-26",
-   "forecastEnd": "2026-12-28",
+   "forecastStart": "2026-12-27",
+   "forecastEnd": "2026-12-29",
    "late": false
   },
   {
@@ -461,8 +461,8 @@
     "Week 4"
    ],
    "weekIndex": 0,
-   "forecastStart": "2026-12-23",
-   "forecastEnd": "2026-12-26",
+   "forecastStart": "2026-12-24",
+   "forecastEnd": "2026-12-27",
    "late": false
   },
   {
@@ -489,8 +489,8 @@
     "Week 4"
    ],
    "weekIndex": 3,
-   "forecastStart": "2026-12-27",
-   "forecastEnd": "2026-12-29",
+   "forecastStart": "2026-12-28",
+   "forecastEnd": "2026-12-30",
    "late": false
   },
   {
@@ -519,8 +519,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2026-12-28",
-   "forecastEnd": "2026-12-30",
+   "forecastStart": "2026-12-29",
+   "forecastEnd": "2026-12-31",
    "late": false
   },
   {
@@ -549,8 +549,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2026-12-29",
-   "forecastEnd": "2026-12-31",
+   "forecastStart": "2026-12-30",
+   "forecastEnd": "2027-01-01",
    "late": false
   },
   {
@@ -579,8 +579,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2026-12-30",
-   "forecastEnd": "2026-12-31",
+   "forecastStart": "2026-12-31",
+   "forecastEnd": "2027-01-01",
    "late": false
   },
   {
@@ -609,8 +609,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2026-12-30",
-   "forecastEnd": "2027-01-02",
+   "forecastStart": "2026-12-31",
+   "forecastEnd": "2027-01-03",
    "late": false
   },
   {
@@ -637,8 +637,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2027-01-01",
-   "forecastEnd": "2027-01-03",
+   "forecastStart": "2027-01-02",
+   "forecastEnd": "2027-01-04",
    "late": false
   },
   {
@@ -665,8 +665,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2027-01-02",
-   "forecastEnd": "2027-01-03",
+   "forecastStart": "2027-01-03",
+   "forecastEnd": "2027-01-04",
    "late": false
   },
   {
@@ -762,8 +762,8 @@
     "Week 3"
    ],
    "weekIndex": 0,
-   "forecastStart": "2026-12-25",
-   "forecastEnd": "2026-12-27",
+   "forecastStart": "2026-12-26",
+   "forecastEnd": "2026-12-28",
    "late": false
   },
   {
@@ -963,20 +963,31 @@
    "late": false
   },
   {
-   "key": "Personal-best leaderboard (founder's request): per rider 0–60, 0–100, ¼ mile, peak accel, top speed, peak braking, peak lateral g and the Envelope score (default sort); filters by kind, class size, vehicle; every column sorts. Runs upload peak g + best g per direction; runs synced before send their row again. Entry: Envelope tab",
+   "key": "Personal-best leaderboard (founder's request): per rider 0–60, 0–100, ¼ mile, peak accel, top speed, peak braking, peak lateral g and the Envelope score (default sort); filters by kind, class size, vehicle; every column sorts. Runs upload peak g + best g per direction; runs synced before send their row again. Own bottom-bar tab: Envelope · Leaderboard · START · Logbook · Garage",
    "number": null,
-   "title": "Personal-best leaderboard (founder's request): per rider 0–60, 0–100, ¼ mile, peak accel, top speed, peak braking, peak lateral g and the Envelope score (default sort); filters by kind, class size, vehicle; every column sorts. Runs upload peak g + best g per direction; runs synced before send their row again. Entry: Envelope tab",
+   "title": "Personal-best leaderboard (founder's request): per rider 0–60, 0–100, ¼ mile, peak accel, top speed, peak braking, peak lateral g and the Envelope score (default sort); filters by kind, class size, vehicle; every column sorts. Runs upload peak g + best g per direction; runs synced before send their row again. Own bottom-bar tab: Envelope · Leaderboard · START · Logbook · Garage",
    "url": null,
    "release": null,
    "column": "done",
    "why": [],
-   "docStatus": "Done 19 Dec; needs the visibility + waiver screens before others' PBs show",
+   "docStatus": "Done 19 Dec, migration live; needs the visibility + waiver screens before others' PBs show",
    "budget": 0,
    "hoursLeft": 0,
-   "prs": [],
+   "prs": [
+    {
+     "number": 78,
+     "url": "https://github.com/josef-ami/mach-daemon/pull/78",
+     "merged": true
+    },
+    {
+     "number": 79,
+     "url": "https://github.com/josef-ami/mach-daemon/pull/79",
+     "merged": true
+    }
+   ],
    "openPRs": [],
    "labels": [],
-   "doneDate": null,
+   "doneDate": "2026-12-20",
    "plannedWeeks": [],
    "weekIndex": 99,
    "extra": true,
@@ -990,32 +1001,32 @@
    "title": "v0.1 (public)",
    "url": "https://github.com/josef-ami/mach-daemon/milestone/1",
    "plan": "2027-01-16",
-   "forecast": "2026-12-29",
+   "forecast": "2026-12-30",
    "hoursLeft": 40,
    "hoursDone": 28,
    "buffer": 12,
    "open": 8,
    "total": 15,
-   "slipDays": -18
+   "slipDays": -17
   },
   {
    "title": "v0.2",
    "url": "https://github.com/josef-ami/mach-daemon/milestone/2",
    "plan": "2027-01-24",
-   "forecast": "2027-01-03",
+   "forecast": "2027-01-04",
    "hoursLeft": 24.5,
    "hoursDone": 2.5,
    "buffer": 5,
    "open": 6,
    "total": 8,
-   "slipDays": -21
+   "slipDays": -20
   },
   {
    "title": "Play production",
    "plan": "2027-01-30",
-   "forecast": "2027-01-12",
+   "forecast": "2027-01-13",
    "derived": "v0.1 + 14-day closed test",
-   "slipDays": -18
+   "slipDays": -17
   }
  ],
  "weeks": [
