@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T16:00:43.111Z",
+ "generated": "2026-12-19T16:36:47.837Z",
  "today": "2026-12-19",
  "repo": "josef-ami/mach-daemon",
  "settings": {
@@ -14,8 +14,8 @@
   ]
  },
  "pace": {
-  "hoursPerDay": 2.64,
-  "hoursPerWeek": 18.5,
+  "hoursPerDay": 4.36,
+  "hoursPerWeek": 30.5,
   "windowStart": "2026-12-13",
   "days": 7,
   "perDay": [
@@ -45,10 +45,15 @@
    },
    {
     "date": "2026-12-19",
-    "hours": 18.5
+    "hours": 30.5
    }
   ],
   "credits": [
+   {
+    "date": "2026-12-19",
+    "hours": 12,
+    "key": "#23"
+   },
    {
     "date": "2026-12-19",
     "hours": 2.5,
@@ -182,14 +187,12 @@
    "url": "https://github.com/josef-ami/mach-daemon/issues/23",
    "issueState": "open",
    "release": "v0.1 (public)",
-   "column": "doing",
-   "why": [
-    "docs/15: part done"
-   ],
-   "docStatus": "Done 19 Dec; Supabase project live in Mumbai (ap-south-1, chosen by measured latency from Dhaka: ~40 ms vs Singapore ~53, Ireland ~170), all 6 migrations applied. Sign-in built 19 Dec (Warm-up's Sync row → email → emailed code → handle; no password, no real name). Left: the upload call",
+   "column": "done",
+   "why": [],
+   "docStatus": "Done 19 Dec; Supabase project live in Mumbai (ap-south-1, chosen by measured latency from Dhaka: ~40 ms vs Singapore ~53, Ireland ~170), all 6 migrations applied. Sign-in and run sync built 19 Dec: Warm-up's Sync row → email → emailed code → handle; every run uploads after it stops (file to the private bucket, numbers, timed track, vehicle), \"only me\", retries without duplicates",
    "docBlock": "Backend (server/): schema, RLS, privacy-zone trimming, storage policies, tested on PostGIS; RunUpload on the phone side",
    "budget": 12,
-   "hoursLeft": 12,
+   "hoursLeft": 0,
    "prs": [
     {
      "number": 53,
@@ -204,7 +207,7 @@
    ],
    "openPRs": [],
    "labels": [],
-   "doneDate": null,
+   "doneDate": "2026-12-19",
    "lastWorkDate": null,
    "plannedStart": "2026-12-27",
    "plannedEnd": "2027-01-02",
@@ -212,8 +215,8 @@
     "Week 2"
    ],
    "weekIndex": 1,
-   "forecastStart": "2026-12-19",
-   "forecastEnd": "2026-12-24",
+   "forecastStart": null,
+   "forecastEnd": null,
    "late": false
   },
   {
@@ -248,8 +251,8 @@
     "Week 2"
    ],
    "weekIndex": 1,
-   "forecastStart": "2026-12-23",
-   "forecastEnd": "2026-12-25",
+   "forecastStart": "2026-12-19",
+   "forecastEnd": "2026-12-20",
    "late": false
   },
   {
@@ -289,8 +292,8 @@
     "Week 3"
    ],
    "weekIndex": 2,
-   "forecastStart": "2026-12-24",
-   "forecastEnd": "2026-12-29",
+   "forecastStart": "2026-12-19",
+   "forecastEnd": "2026-12-22",
    "late": false
   },
   {
@@ -330,8 +333,8 @@
     "Week 3"
    ],
    "weekIndex": 2,
-   "forecastStart": "2026-12-28",
-   "forecastEnd": "2026-12-30",
+   "forecastStart": "2026-12-21",
+   "forecastEnd": "2026-12-23",
    "late": false
   },
   {
@@ -371,8 +374,8 @@
     "Week 3"
    ],
    "weekIndex": 2,
-   "forecastStart": "2026-12-29",
-   "forecastEnd": "2027-01-01",
+   "forecastStart": "2026-12-22",
+   "forecastEnd": "2026-12-24",
    "late": false
   },
   {
@@ -427,8 +430,8 @@
     "Week 4"
    ],
    "weekIndex": 3,
-   "forecastStart": "2027-01-04",
-   "forecastEnd": "2027-01-07",
+   "forecastStart": "2026-12-26",
+   "forecastEnd": "2026-12-28",
    "late": false
   },
   {
@@ -458,8 +461,8 @@
     "Week 4"
    ],
    "weekIndex": 0,
-   "forecastStart": "2026-12-31",
-   "forecastEnd": "2027-01-04",
+   "forecastStart": "2026-12-23",
+   "forecastEnd": "2026-12-26",
    "late": false
   },
   {
@@ -486,8 +489,8 @@
     "Week 4"
    ],
    "weekIndex": 3,
-   "forecastStart": "2027-01-06",
-   "forecastEnd": "2027-01-08",
+   "forecastStart": "2026-12-27",
+   "forecastEnd": "2026-12-29",
    "late": false
   },
   {
@@ -516,8 +519,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2027-01-07",
-   "forecastEnd": "2027-01-10",
+   "forecastStart": "2026-12-28",
+   "forecastEnd": "2026-12-30",
    "late": false
   },
   {
@@ -546,8 +549,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2027-01-09",
-   "forecastEnd": "2027-01-11",
+   "forecastStart": "2026-12-29",
+   "forecastEnd": "2026-12-31",
    "late": false
   },
   {
@@ -576,8 +579,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2027-01-10",
-   "forecastEnd": "2027-01-12",
+   "forecastStart": "2026-12-30",
+   "forecastEnd": "2026-12-31",
    "late": false
   },
   {
@@ -606,8 +609,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2027-01-11",
-   "forecastEnd": "2027-01-15",
+   "forecastStart": "2026-12-30",
+   "forecastEnd": "2027-01-02",
    "late": false
   },
   {
@@ -634,8 +637,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2027-01-14",
-   "forecastEnd": "2027-01-16",
+   "forecastStart": "2027-01-01",
+   "forecastEnd": "2027-01-03",
    "late": false
   },
   {
@@ -662,8 +665,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2027-01-16",
-   "forecastEnd": "2027-01-17",
+   "forecastStart": "2027-01-02",
+   "forecastEnd": "2027-01-03",
    "late": false
   },
   {
@@ -759,8 +762,8 @@
     "Week 3"
    ],
    "weekIndex": 0,
-   "forecastStart": "2027-01-03",
-   "forecastEnd": "2027-01-05",
+   "forecastStart": "2026-12-25",
+   "forecastEnd": "2026-12-27",
    "late": false
   },
   {
@@ -965,32 +968,32 @@
    "title": "v0.1 (public)",
    "url": "https://github.com/josef-ami/mach-daemon/milestone/1",
    "plan": "2027-01-16",
-   "forecast": "2027-01-08",
-   "hoursLeft": 52,
-   "hoursDone": 16,
+   "forecast": "2026-12-29",
+   "hoursLeft": 40,
+   "hoursDone": 28,
    "buffer": 12,
-   "open": 9,
+   "open": 8,
    "total": 15,
-   "slipDays": -8
+   "slipDays": -18
   },
   {
    "title": "v0.2",
    "url": "https://github.com/josef-ami/mach-daemon/milestone/2",
    "plan": "2027-01-24",
-   "forecast": "2027-01-17",
+   "forecast": "2027-01-03",
    "hoursLeft": 24.5,
    "hoursDone": 2.5,
    "buffer": 5,
    "open": 6,
    "total": 8,
-   "slipDays": -7
+   "slipDays": -21
   },
   {
    "title": "Play production",
    "plan": "2027-01-30",
-   "forecast": "2027-01-22",
+   "forecast": "2027-01-12",
    "derived": "v0.1 + 14-day closed test",
-   "slipDays": -8
+   "slipDays": -18
   }
  ],
  "weeks": [
