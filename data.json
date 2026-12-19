@@ -1,0 +1,1060 @@
+{
+ "generated": "2026-12-19T11:12:36.423Z",
+ "today": "2026-12-19",
+ "repo": "josef-ami/mach-daemon",
+ "settings": {
+  "tz": "Asia/Dhaka",
+  "rateWindowDays": 28,
+  "rateMinDays": 7,
+  "recentDays": 7,
+  "recentWeight": 2,
+  "releaseMilestones": [
+   "v0.1 (public)",
+   "v0.2"
+  ]
+ },
+ "pace": {
+  "hoursPerDay": 2.29,
+  "hoursPerWeek": 16,
+  "windowStart": "2026-12-13",
+  "days": 7,
+  "perDay": [
+   {
+    "date": "2026-12-13",
+    "hours": 0
+   },
+   {
+    "date": "2026-12-14",
+    "hours": 0
+   },
+   {
+    "date": "2026-12-15",
+    "hours": 0
+   },
+   {
+    "date": "2026-12-16",
+    "hours": 0
+   },
+   {
+    "date": "2026-12-17",
+    "hours": 0
+   },
+   {
+    "date": "2026-12-18",
+    "hours": 0
+   },
+   {
+    "date": "2026-12-19",
+    "hours": 16
+   }
+  ],
+  "credits": [
+   {
+    "date": "2026-12-19",
+    "hours": 4,
+    "key": "#40"
+   },
+   {
+    "date": "2026-12-19",
+    "hours": 3,
+    "key": "#41"
+   },
+   {
+    "date": "2026-12-19",
+    "hours": 5,
+    "key": "#43"
+   },
+   {
+    "date": "2026-12-19",
+    "hours": 4,
+    "key": "#44"
+   }
+  ]
+ },
+ "columns": [
+  {
+   "id": "backlog",
+   "title": "Backlog"
+  },
+  {
+   "id": "week",
+   "title": "This week",
+   "sub": "Week 1 (20–26 Dec): the phone side"
+  },
+  {
+   "id": "doing",
+   "title": "Doing"
+  },
+  {
+   "id": "done",
+   "title": "Done"
+  }
+ ],
+ "cards": [
+  {
+   "key": "#21",
+   "number": 21,
+   "title": "Sensor core + recorder (Android)",
+   "url": "https://github.com/josef-ami/mach-daemon/issues/21",
+   "issueState": "closed",
+   "release": "v0.1 (public)",
+   "column": "done",
+   "why": [],
+   "docStatus": "Done",
+   "docBlock": "bus, sensor_core, recorder (record, replay, GPX/CSV), recording app, Logbook",
+   "budget": 0,
+   "hoursLeft": 0,
+   "prs": [
+    {
+     "number": 14,
+     "url": "https://github.com/josef-ami/mach-daemon/pull/14",
+     "merged": true
+    }
+   ],
+   "openPRs": [],
+   "labels": [],
+   "doneDate": "2026-12-19",
+   "lastWorkDate": null,
+   "plannedStart": null,
+   "plannedEnd": null,
+   "plannedWeeks": [],
+   "weekIndex": 99,
+   "forecastStart": null,
+   "forecastEnd": null,
+   "late": false
+  },
+  {
+   "key": "#22",
+   "number": 22,
+   "title": "Run summary: stats, lean, acceleration runs",
+   "url": "https://github.com/josef-ami/mach-daemon/issues/22",
+   "issueState": "closed",
+   "release": "v0.1 (public)",
+   "column": "done",
+   "why": [],
+   "docStatus": "Done",
+   "docBlock": "Debrief: stats, lean, Envelope (g-g), 0–60/0–100, quarter mile, hard brake/accel counts, corners, route map",
+   "budget": 0,
+   "hoursLeft": 0,
+   "prs": [
+    {
+     "number": 46,
+     "url": "https://github.com/josef-ami/mach-daemon/pull/46",
+     "merged": true
+    }
+   ],
+   "openPRs": [],
+   "labels": [],
+   "doneDate": "2026-12-19",
+   "lastWorkDate": null,
+   "plannedStart": null,
+   "plannedEnd": null,
+   "plannedWeeks": [],
+   "weekIndex": 99,
+   "forecastStart": null,
+   "forecastEnd": null,
+   "late": false
+  },
+  {
+   "key": "#23",
+   "number": 23,
+   "title": "Backend: Supabase schema, auth, run upload, visibility, privacy zones, waiver",
+   "url": "https://github.com/josef-ami/mach-daemon/issues/23",
+   "issueState": "open",
+   "release": "v0.1 (public)",
+   "column": "doing",
+   "why": [
+    "docs/15: part done"
+   ],
+   "docStatus": "Done 19 Dec except the Supabase project, sign-in and the upload call (need the founder's account and a sign-in design)",
+   "docBlock": "Backend (server/): schema, RLS, privacy-zone trimming, storage policies, tested on PostGIS; RunUpload on the phone side",
+   "budget": 12,
+   "hoursLeft": 12,
+   "prs": [
+    {
+     "number": 53,
+     "url": "https://github.com/josef-ami/mach-daemon/pull/53",
+     "merged": true
+    },
+    {
+     "number": 59,
+     "url": "https://github.com/josef-ami/mach-daemon/pull/59",
+     "merged": true
+    }
+   ],
+   "openPRs": [],
+   "labels": [],
+   "doneDate": null,
+   "lastWorkDate": null,
+   "plannedStart": "2026-12-27",
+   "plannedEnd": "2027-01-02",
+   "plannedWeeks": [
+    "Week 2"
+   ],
+   "weekIndex": 1,
+   "forecastStart": "2026-12-19",
+   "forecastEnd": "2026-12-25",
+   "late": false
+  },
+  {
+   "key": "#24",
+   "number": 24,
+   "title": "Profiles + garage",
+   "url": "https://github.com/josef-ami/mach-daemon/issues/24",
+   "issueState": "open",
+   "release": "v0.1 (public)",
+   "column": "doing",
+   "why": [
+    "docs/15: part done"
+   ],
+   "docStatus": "Done; cloud sync left",
+   "docBlock": "Vehicle picker (Warm-up's Vehicle row; no Garage tab since 19 Dec)",
+   "budget": 3,
+   "hoursLeft": 3,
+   "prs": [
+    {
+     "number": 46,
+     "url": "https://github.com/josef-ami/mach-daemon/pull/46",
+     "merged": true
+    }
+   ],
+   "openPRs": [],
+   "labels": [],
+   "doneDate": null,
+   "lastWorkDate": null,
+   "plannedStart": "2026-12-27",
+   "plannedEnd": "2027-01-02",
+   "plannedWeeks": [
+    "Week 2"
+   ],
+   "weekIndex": 1,
+   "forecastStart": "2026-12-24",
+   "forecastEnd": "2026-12-26",
+   "late": false
+  },
+  {
+   "key": "#25",
+   "number": 25,
+   "title": "Segments: seed import + server-side matching (PostGIS)",
+   "url": "https://github.com/josef-ami/mach-daemon/issues/25",
+   "issueState": "open",
+   "release": "v0.1 (public)",
+   "column": "doing",
+   "why": [
+    "docs/15: part done"
+   ],
+   "docStatus": "Done 19 Dec, tested on PostGIS; real segments wait for the founder's GPX",
+   "docBlock": "Segments, matching, efforts, boards (database); seed import tool",
+   "budget": 10,
+   "hoursLeft": 10,
+   "prs": [
+    {
+     "number": 60,
+     "url": "https://github.com/josef-ami/mach-daemon/pull/60",
+     "merged": true
+    },
+    {
+     "number": 62,
+     "url": "https://github.com/josef-ami/mach-daemon/pull/62",
+     "merged": true
+    }
+   ],
+   "openPRs": [],
+   "labels": [],
+   "doneDate": null,
+   "lastWorkDate": null,
+   "plannedStart": "2027-01-03",
+   "plannedEnd": "2027-01-09",
+   "plannedWeeks": [
+    "Week 3"
+   ],
+   "weekIndex": 2,
+   "forecastStart": "2026-12-25",
+   "forecastEnd": "2026-12-30",
+   "late": false
+  },
+  {
+   "key": "#26",
+   "number": 26,
+   "title": "Efforts: acceleration times, top speed",
+   "url": "https://github.com/josef-ami/mach-daemon/issues/26",
+   "issueState": "open",
+   "release": "v0.1 (public)",
+   "column": "doing",
+   "why": [
+    "docs/15: part done"
+   ],
+   "docStatus": "Done 19 Dec, tested on PostGIS; real segments wait for the founder's GPX",
+   "docBlock": "Segments, matching, efforts, boards (database); seed import tool",
+   "budget": 2,
+   "hoursLeft": 2,
+   "prs": [
+    {
+     "number": 60,
+     "url": "https://github.com/josef-ami/mach-daemon/pull/60",
+     "merged": true
+    },
+    {
+     "number": 62,
+     "url": "https://github.com/josef-ami/mach-daemon/pull/62",
+     "merged": true
+    }
+   ],
+   "openPRs": [],
+   "labels": [],
+   "doneDate": null,
+   "lastWorkDate": null,
+   "plannedStart": "2027-01-03",
+   "plannedEnd": "2027-01-09",
+   "plannedWeeks": [
+    "Week 3"
+   ],
+   "weekIndex": 2,
+   "forecastStart": "2026-12-29",
+   "forecastEnd": "2026-12-31",
+   "late": false
+  },
+  {
+   "key": "#27",
+   "number": 27,
+   "title": "Boards by class",
+   "url": "https://github.com/josef-ami/mach-daemon/issues/27",
+   "issueState": "open",
+   "release": "v0.1 (public)",
+   "column": "doing",
+   "why": [
+    "docs/15: part done"
+   ],
+   "docStatus": "Done 19 Dec, tested on PostGIS; real segments wait for the founder's GPX",
+   "docBlock": "Segments, matching, efforts, boards (database); seed import tool",
+   "budget": 5,
+   "hoursLeft": 5,
+   "prs": [
+    {
+     "number": 60,
+     "url": "https://github.com/josef-ami/mach-daemon/pull/60",
+     "merged": true
+    },
+    {
+     "number": 62,
+     "url": "https://github.com/josef-ami/mach-daemon/pull/62",
+     "merged": true
+    }
+   ],
+   "openPRs": [],
+   "labels": [],
+   "doneDate": null,
+   "lastWorkDate": null,
+   "plannedStart": "2027-01-03",
+   "plannedEnd": "2027-01-09",
+   "plannedWeeks": [
+    "Week 3"
+   ],
+   "weekIndex": 2,
+   "forecastStart": "2026-12-30",
+   "forecastEnd": "2027-01-02",
+   "late": false
+  },
+  {
+   "key": "#28",
+   "number": 28,
+   "title": "Spoof checks (basic)",
+   "url": "https://github.com/josef-ami/mach-daemon/issues/28",
+   "issueState": "open",
+   "release": "v0.2",
+   "column": "backlog",
+   "why": [],
+   "docStatus": null,
+   "docBlock": null,
+   "budget": 2.5,
+   "hoursLeft": 2.5,
+   "prs": [],
+   "openPRs": [],
+   "labels": [],
+   "doneDate": null,
+   "lastWorkDate": null,
+   "plannedStart": "2027-01-17",
+   "plannedEnd": "2027-01-24",
+   "plannedWeeks": [
+    "v0.2"
+   ],
+   "weekIndex": 4,
+   "forecastStart": "2027-01-10",
+   "forecastEnd": "2027-01-12",
+   "late": false
+  },
+  {
+   "key": "#29",
+   "number": 29,
+   "title": "Web viewer (Flutter web)",
+   "url": "https://github.com/josef-ami/mach-daemon/issues/29",
+   "issueState": "open",
+   "release": "v0.1 (public)",
+   "column": "backlog",
+   "why": [],
+   "docStatus": "Not started",
+   "docBlock": "Web viewer, iPhone build",
+   "budget": 5,
+   "hoursLeft": 5,
+   "prs": [],
+   "openPRs": [],
+   "labels": [],
+   "doneDate": null,
+   "lastWorkDate": null,
+   "plannedStart": "2027-01-10",
+   "plannedEnd": "2027-01-16",
+   "plannedWeeks": [
+    "Week 4"
+   ],
+   "weekIndex": 3,
+   "forecastStart": "2027-01-07",
+   "forecastEnd": "2027-01-10",
+   "late": false
+  },
+  {
+   "key": "#30",
+   "number": 30,
+   "title": "iPhone crew build (SideStore)",
+   "url": "https://github.com/josef-ami/mach-daemon/issues/30",
+   "issueState": "open",
+   "release": "v0.1 (public)",
+   "column": "week",
+   "why": [],
+   "docStatus": "Not started",
+   "docBlock": "Web viewer, iPhone build",
+   "budget": 10,
+   "hoursLeft": 10,
+   "prs": [],
+   "openPRs": [],
+   "labels": [],
+   "doneDate": null,
+   "lastWorkDate": null,
+   "plannedStart": "2026-12-20",
+   "plannedEnd": "2027-01-16",
+   "plannedWeeks": [
+    "Week 1",
+    "Week 2",
+    "Week 3",
+    "Week 4"
+   ],
+   "weekIndex": 0,
+   "forecastStart": "2027-01-02",
+   "forecastEnd": "2027-01-07",
+   "late": false
+  },
+  {
+   "key": "#31",
+   "number": 31,
+   "title": "Release v0.1: GitHub release, Play closed test, waiver text",
+   "url": "https://github.com/josef-ami/mach-daemon/issues/31",
+   "issueState": "open",
+   "release": "v0.1 (public)",
+   "column": "backlog",
+   "why": [],
+   "docStatus": null,
+   "docBlock": null,
+   "budget": 3,
+   "hoursLeft": 3,
+   "prs": [],
+   "openPRs": [],
+   "labels": [],
+   "doneDate": null,
+   "lastWorkDate": null,
+   "plannedStart": "2027-01-10",
+   "plannedEnd": "2027-01-16",
+   "plannedWeeks": [
+    "Week 4"
+   ],
+   "weekIndex": 3,
+   "forecastStart": "2027-01-09",
+   "forecastEnd": "2027-01-11",
+   "late": false
+  },
+  {
+   "key": "#32",
+   "number": 32,
+   "title": "Follow + chronological feed",
+   "url": "https://github.com/josef-ami/mach-daemon/issues/32",
+   "issueState": "open",
+   "release": "v0.2",
+   "column": "backlog",
+   "why": [],
+   "docStatus": null,
+   "docBlock": null,
+   "budget": 6,
+   "hoursLeft": 6,
+   "prs": [],
+   "openPRs": [],
+   "labels": [],
+   "doneDate": null,
+   "lastWorkDate": null,
+   "plannedStart": "2027-01-17",
+   "plannedEnd": "2027-01-24",
+   "plannedWeeks": [
+    "v0.2"
+   ],
+   "weekIndex": 4,
+   "forecastStart": "2027-01-11",
+   "forecastEnd": "2027-01-15",
+   "late": false
+  },
+  {
+   "key": "#33",
+   "number": 33,
+   "title": "Kudos",
+   "url": "https://github.com/josef-ami/mach-daemon/issues/33",
+   "issueState": "open",
+   "release": "v0.2",
+   "column": "backlog",
+   "why": [],
+   "docStatus": null,
+   "docBlock": null,
+   "budget": 2,
+   "hoursLeft": 2,
+   "prs": [],
+   "openPRs": [],
+   "labels": [],
+   "doneDate": null,
+   "lastWorkDate": null,
+   "plannedStart": "2027-01-17",
+   "plannedEnd": "2027-01-24",
+   "plannedWeeks": [
+    "v0.2"
+   ],
+   "weekIndex": 4,
+   "forecastStart": "2027-01-14",
+   "forecastEnd": "2027-01-16",
+   "late": false
+  },
+  {
+   "key": "#34",
+   "number": 34,
+   "title": "Comments on runs",
+   "url": "https://github.com/josef-ami/mach-daemon/issues/34",
+   "issueState": "open",
+   "release": "v0.2",
+   "column": "backlog",
+   "why": [],
+   "docStatus": null,
+   "docBlock": null,
+   "budget": 3,
+   "hoursLeft": 3,
+   "prs": [],
+   "openPRs": [],
+   "labels": [],
+   "doneDate": null,
+   "lastWorkDate": null,
+   "plannedStart": "2027-01-17",
+   "plannedEnd": "2027-01-24",
+   "plannedWeeks": [
+    "v0.2"
+   ],
+   "weekIndex": 4,
+   "forecastStart": "2027-01-15",
+   "forecastEnd": "2027-01-17",
+   "late": false
+  },
+  {
+   "key": "#35",
+   "number": 35,
+   "title": "Clubs/crews with club boards",
+   "url": "https://github.com/josef-ami/mach-daemon/issues/35",
+   "issueState": "open",
+   "release": "v0.2",
+   "column": "backlog",
+   "why": [],
+   "docStatus": null,
+   "docBlock": null,
+   "budget": 8,
+   "hoursLeft": 8,
+   "prs": [],
+   "openPRs": [],
+   "labels": [],
+   "doneDate": null,
+   "lastWorkDate": null,
+   "plannedStart": "2027-01-17",
+   "plannedEnd": "2027-01-24",
+   "plannedWeeks": [
+    "v0.2"
+   ],
+   "weekIndex": 4,
+   "forecastStart": "2027-01-16",
+   "forecastEnd": "2027-01-21",
+   "late": false
+  },
+  {
+   "key": "#36",
+   "number": 36,
+   "title": "Corner times",
+   "url": "https://github.com/josef-ami/mach-daemon/issues/36",
+   "issueState": "open",
+   "release": "v0.2",
+   "column": "backlog",
+   "why": [],
+   "docStatus": null,
+   "docBlock": null,
+   "budget": 3,
+   "hoursLeft": 3,
+   "prs": [],
+   "openPRs": [],
+   "labels": [],
+   "doneDate": null,
+   "lastWorkDate": null,
+   "plannedStart": "2027-01-17",
+   "plannedEnd": "2027-01-24",
+   "plannedWeeks": [
+    "v0.2"
+   ],
+   "weekIndex": 4,
+   "forecastStart": "2027-01-20",
+   "forecastEnd": "2027-01-22",
+   "late": false
+  },
+  {
+   "key": "#37",
+   "number": 37,
+   "title": "Full IMU-vs-GPS spoof check",
+   "url": "https://github.com/josef-ami/mach-daemon/issues/37",
+   "issueState": "open",
+   "release": "v0.2",
+   "column": "backlog",
+   "why": [],
+   "docStatus": null,
+   "docBlock": null,
+   "budget": 2.5,
+   "hoursLeft": 2.5,
+   "prs": [],
+   "openPRs": [],
+   "labels": [],
+   "doneDate": null,
+   "lastWorkDate": null,
+   "plannedStart": "2027-01-17",
+   "plannedEnd": "2027-01-24",
+   "plannedWeeks": [
+    "v0.2"
+   ],
+   "weekIndex": 4,
+   "forecastStart": "2027-01-21",
+   "forecastEnd": "2027-01-23",
+   "late": false
+  },
+  {
+   "key": "#40",
+   "number": 40,
+   "title": "Director level on a rolling window (no music)",
+   "url": "https://github.com/josef-ami/mach-daemon/issues/40",
+   "issueState": "open",
+   "release": "v0.1 (public)",
+   "column": "done",
+   "why": [],
+   "docStatus": "Done, rolling window on the ride screen (LevelFuse), car table",
+   "docBlock": "director: scoring, gates, Level, Sky and Song machines, 12 §11 rides as tests",
+   "budget": 4,
+   "hoursLeft": 0,
+   "prs": [
+    {
+     "number": 48,
+     "url": "https://github.com/josef-ami/mach-daemon/pull/48",
+     "merged": true
+    }
+   ],
+   "openPRs": [],
+   "labels": [],
+   "doneDate": "2026-12-19",
+   "lastWorkDate": null,
+   "plannedStart": "2026-12-20",
+   "plannedEnd": "2026-12-26",
+   "plannedWeeks": [
+    "Week 1"
+   ],
+   "weekIndex": 0,
+   "forecastStart": null,
+   "forecastEnd": null,
+   "late": false
+  },
+  {
+   "key": "#41",
+   "number": 41,
+   "title": "Ride screen base (docs/06 minus music)",
+   "url": "https://github.com/josef-ami/mach-daemon/issues/41",
+   "issueState": "open",
+   "release": "v0.1 (public)",
+   "column": "done",
+   "why": [],
+   "docStatus": "Done, level slot + light bar driven by the Director, Down · Up on screen",
+   "docBlock": "Ride screen from the mockup: light bar, top row, landscape, day/night, Restart/Stop",
+   "budget": 3,
+   "hoursLeft": 0,
+   "prs": [
+    {
+     "number": 59,
+     "url": "https://github.com/josef-ami/mach-daemon/pull/59",
+     "merged": true
+    }
+   ],
+   "openPRs": [],
+   "labels": [],
+   "doneDate": "2026-12-19",
+   "lastWorkDate": null,
+   "plannedStart": "2026-12-20",
+   "plannedEnd": "2026-12-26",
+   "plannedWeeks": [
+    "Week 1"
+   ],
+   "weekIndex": 0,
+   "forecastStart": null,
+   "forecastEnd": null,
+   "late": false
+  },
+  {
+   "key": "#42",
+   "number": 42,
+   "title": "Navigate to segment start (hand-off)",
+   "url": "https://github.com/josef-ami/mach-daemon/issues/42",
+   "issueState": "open",
+   "release": "v0.1 (public)",
+   "column": "week",
+   "why": [],
+   "docStatus": null,
+   "docBlock": null,
+   "budget": 2,
+   "hoursLeft": 2,
+   "prs": [],
+   "openPRs": [],
+   "labels": [],
+   "doneDate": null,
+   "lastWorkDate": null,
+   "plannedStart": "2026-12-20",
+   "plannedEnd": "2027-01-09",
+   "plannedWeeks": [
+    "Week 1",
+    "Week 3"
+   ],
+   "weekIndex": 0,
+   "forecastStart": "2027-01-06",
+   "forecastEnd": "2027-01-08",
+   "late": false
+  },
+  {
+   "key": "#43",
+   "number": 43,
+   "title": "Solo map band",
+   "url": "https://github.com/josef-ami/mach-daemon/issues/43",
+   "issueState": "open",
+   "release": "v0.1 (public)",
+   "column": "done",
+   "why": [],
+   "docStatus": "Done 19 Dec, checked on the founder's phone",
+   "docBlock": "Road notes from Google Maps, solo map band, Warm-up GPS lock, screen kept on, diagnostics logs",
+   "budget": 5,
+   "hoursLeft": 0,
+   "prs": [
+    {
+     "number": 59,
+     "url": "https://github.com/josef-ami/mach-daemon/pull/59",
+     "merged": true
+    }
+   ],
+   "openPRs": [],
+   "labels": [],
+   "doneDate": "2026-12-19",
+   "lastWorkDate": null,
+   "plannedStart": "2026-12-27",
+   "plannedEnd": "2027-01-02",
+   "plannedWeeks": [
+    "Week 2"
+   ],
+   "weekIndex": 1,
+   "forecastStart": null,
+   "forecastEnd": null,
+   "late": false
+  },
+  {
+   "key": "#44",
+   "number": 44,
+   "title": "Road-note band from Google Maps' notification (Android)",
+   "url": "https://github.com/josef-ami/mach-daemon/issues/44",
+   "issueState": "open",
+   "release": "v0.1 (public)",
+   "column": "done",
+   "why": [],
+   "docStatus": "Done 19 Dec, checked on the founder's phone",
+   "docBlock": "Road notes from Google Maps, solo map band, Warm-up GPS lock, screen kept on, diagnostics logs",
+   "budget": 4,
+   "hoursLeft": 0,
+   "prs": [
+    {
+     "number": 59,
+     "url": "https://github.com/josef-ami/mach-daemon/pull/59",
+     "merged": true
+    }
+   ],
+   "openPRs": [],
+   "labels": [],
+   "doneDate": "2026-12-19",
+   "lastWorkDate": null,
+   "plannedStart": "2026-12-20",
+   "plannedEnd": "2026-12-26",
+   "plannedWeeks": [
+    "Week 1"
+   ],
+   "weekIndex": 0,
+   "forecastStart": null,
+   "forecastEnd": null,
+   "late": false
+  },
+  {
+   "key": "#45",
+   "number": 45,
+   "title": "g-g diagram + braking/accel counts",
+   "url": "https://github.com/josef-ami/mach-daemon/issues/45",
+   "issueState": "closed",
+   "release": "v0.2",
+   "column": "done",
+   "why": [],
+   "docStatus": "Done",
+   "docBlock": "Debrief: stats, lean, Envelope (g-g), 0–60/0–100, quarter mile, hard brake/accel counts, corners, route map",
+   "budget": 0,
+   "hoursLeft": 0,
+   "prs": [
+    {
+     "number": 46,
+     "url": "https://github.com/josef-ami/mach-daemon/pull/46",
+     "merged": true
+    }
+   ],
+   "openPRs": [],
+   "labels": [],
+   "doneDate": "2026-12-19",
+   "lastWorkDate": null,
+   "plannedStart": null,
+   "plannedEnd": null,
+   "plannedWeeks": [],
+   "weekIndex": 99,
+   "forecastStart": null,
+   "forecastEnd": null,
+   "late": false
+  },
+  {
+   "key": "Style tab (bests with vehicle limits, Envelope of all runs with your edge and the vehicle's limit, how you ride, speeds)",
+   "number": null,
+   "title": "Style tab (bests with vehicle limits, Envelope of all runs with your edge and the vehicle's limit, how you ride, speeds)",
+   "url": null,
+   "release": null,
+   "column": "done",
+   "why": [],
+   "docStatus": "Done 19 Dec (founder's request)",
+   "budget": 0,
+   "hoursLeft": 0,
+   "prs": [
+    {
+     "number": 59,
+     "url": "https://github.com/josef-ami/mach-daemon/pull/59",
+     "merged": true
+    },
+    {
+     "number": 61,
+     "url": "https://github.com/josef-ami/mach-daemon/pull/61",
+     "merged": true
+    },
+    {
+     "number": 63,
+     "url": "https://github.com/josef-ami/mach-daemon/pull/63",
+     "merged": true
+    }
+   ],
+   "openPRs": [],
+   "labels": [],
+   "doneDate": "2026-12-19",
+   "plannedWeeks": [],
+   "weekIndex": 99,
+   "extra": true,
+   "forecastStart": null,
+   "forecastEnd": null,
+   "late": false
+  },
+  {
+   "key": "Debrief GPS glitch filter (speed spikes, teleports, repeats, impossible values)",
+   "number": null,
+   "title": "Debrief GPS glitch filter (speed spikes, teleports, repeats, impossible values)",
+   "url": null,
+   "release": null,
+   "column": "done",
+   "why": [],
+   "docStatus": "Done 19 Dec",
+   "budget": 0,
+   "hoursLeft": 0,
+   "prs": [
+    {
+     "number": 59,
+     "url": "https://github.com/josef-ami/mach-daemon/pull/59",
+     "merged": true
+    }
+   ],
+   "openPRs": [],
+   "labels": [],
+   "doneDate": "2026-12-19",
+   "plannedWeeks": [],
+   "weekIndex": 99,
+   "extra": true,
+   "forecastStart": null,
+   "forecastEnd": null,
+   "late": false
+  }
+ ],
+ "releases": [
+  {
+   "title": "v0.1 (public)",
+   "url": "https://github.com/josef-ami/mach-daemon/milestone/1",
+   "plan": "2027-01-16",
+   "forecast": "2027-01-11",
+   "hoursLeft": 52,
+   "hoursDone": 16,
+   "buffer": 12,
+   "open": 9,
+   "total": 15,
+   "slipDays": -5
+  },
+  {
+   "title": "v0.2",
+   "url": "https://github.com/josef-ami/mach-daemon/milestone/2",
+   "plan": "2027-01-24",
+   "forecast": "2027-01-23",
+   "hoursLeft": 27,
+   "hoursDone": 0,
+   "buffer": 5,
+   "open": 7,
+   "total": 8,
+   "slipDays": -1
+  },
+  {
+   "title": "Play production",
+   "plan": "2027-01-30",
+   "forecast": "2027-01-25",
+   "derived": "v0.1 + 14-day closed test",
+   "slipDays": -5
+  }
+ ],
+ "weeks": [
+  {
+   "name": "Week 1",
+   "title": "Week 1 (20–26 Dec): the phone side",
+   "start": "2026-12-20",
+   "end": "2026-12-26",
+   "issues": [
+    40,
+    41,
+    44,
+    42,
+    30
+   ]
+  },
+  {
+   "name": "Week 2",
+   "title": "Week 2 (27 Dec–2 Jan): Supabase",
+   "start": "2026-12-27",
+   "end": "2027-01-02",
+   "issues": [
+    23,
+    24,
+    43,
+    30
+   ]
+  },
+  {
+   "name": "Week 3",
+   "title": "Week 3 (3–9 Jan): segments and boards",
+   "start": "2027-01-03",
+   "end": "2027-01-09",
+   "issues": [
+    25,
+    26,
+    27,
+    42,
+    30
+   ]
+  },
+  {
+   "name": "Week 4",
+   "title": "Week 4 (10–16 Jan): web and release",
+   "start": "2027-01-10",
+   "end": "2027-01-16",
+   "issues": [
+    29,
+    31,
+    30
+   ]
+  },
+  {
+   "name": "v0.2",
+   "title": "v0.2 (17–24 Jan)",
+   "start": "2027-01-17",
+   "end": "2027-01-24",
+   "issues": [
+    32,
+    33,
+    34,
+    35,
+    36,
+    28,
+    37
+   ]
+  }
+ ],
+ "currentWeek": "Week 1",
+ "macWeekends": [
+  {
+   "start": "2026-12-25",
+   "end": "2026-12-26",
+   "label": "toolchain, recorder on iPhone"
+  },
+  {
+   "start": "2027-01-01",
+   "end": "2027-01-02",
+   "label": "upload from iPhone"
+  },
+  {
+   "start": "2027-01-08",
+   "end": "2027-01-09",
+   "label": "Debrief + boards on iPhone"
+  },
+  {
+   "start": "2027-01-15",
+   "end": "2027-01-16",
+   "label": "IPA, SideStore installs for the crew"
+  }
+ ],
+ "deadlines": [
+  {
+   "date": "2027-01-05",
+   "label": "GPX/links due (founder)"
+  }
+ ],
+ "decisions": [
+  "Board time windows",
+  "EV kW→class mapping",
+  "Moderation owner",
+  "Minimum segment length",
+  "Play account type",
+  "Paywall policy"
+ ],
+ "openQuestions": [
+  "Board time windows: all-time, this year, this month, today (question skipped).",
+  "EV mapping: which kW range goes into which cc class.",
+  "Reporting and moderation: who reviews flagged runs and reported comments.",
+  "Segment rules: minimum length for public and private segments. Whether OSM geometry or ride popularity should *suggest* candidate segments to the founder (they no longer create public segments).",
+  "Play developer account: personal (12-tester rule) or organization.",
+  "Investor metrics to track from day one.",
+  "Paywall policy: whether core features (recording, boards, segments, social) are promised free for good. Strava moving free features behind its subscription is a major source of user anger (§9)."
+ ],
+ "risks": [
+  "Public speed boards on public roads, speed limits ignored, no age gate: the risks recorded in 04 §7.3 stand (Snapchat Speed Filter case, app-store rules on risky activity, logged speed as evidence). Google Play review may question it. Decided by the founder on 19 Dec 2026 with these risks on record.",
+  "Phone GPS at ~1 Hz limits timing precision on short segments and acceleration runs; show times to 0.1 s at most and grade them phone-only (04 §4.4).",
+  "No spoof checks in v0.1: public boards can be gamed with fake GPS for 8 days.",
+  "Road notes from Google Maps' notification: Android only; breaks if Google changes the notification; needs notification access, which Play review may question.",
+  "Empty boards at launch: depends on the seed set and testers.",
+  "Updates during the Play closed test (v0.2 ships mid-test): keep the closed-test build stable where possible.",
+  "Mac access: the iPhone crew build depends on the Mac weekends of 25–26 Dec, 1–2, 8–9 and 15–16 Jan.",
+  "No privacy policy in v0.1 (founder rejected the launch kit, 19 Dec 2026): Google Play asks for a privacy policy link, especially for apps that use location, so the Play closed test may be blocked without one."
+ ]
+}

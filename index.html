@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MACH DAEMON · Roadmap</title>
+<link rel="icon" href="favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;500;600;700&family=Barlow:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  /* Night tokens from docs/06. Colour carries meaning only: green = done/on track, amber = in progress,
+     red = late, magenta = forecast route. */
+  :root {
+    --bg: #000; --panel: #0c0c0c; --card: #141414; --line: #262626; --text: #fff; --text2: #a0a0a0;
+    --green: #34c759; --amber: #ffb020; --red: #ff3b30; --magenta: #ff4fd8; --lit: #fff;
+    --num: 'Barlow Semi Condensed', system-ui, sans-serif; --body: 'Barlow', system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.45 var(--body); }
+  a { color: inherit; }
+  header { display: flex; align-items: center; gap: 16px; padding: 20px 24px; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+  header img { height: 34px; }
+  header h1 { font: 600 20px var(--num); letter-spacing: .08em; text-transform: uppercase; margin: 0; }
+  header .meta { margin-left: auto; color: var(--text2); font: 13px var(--num); letter-spacing: .04em; }
+  main { padding: 20px 24px 60px; max-width: 1500px; margin: 0 auto; }
+  h2 { font: 600 14px var(--num); letter-spacing: .14em; text-transform: uppercase; color: var(--text2); margin: 36px 0 12px; }
+  .label { font: 500 12px var(--num); letter-spacing: .1em; text-transform: uppercase; color: var(--text2); }
+
+  /* Headline tiles */
+  .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
+  .tile { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+  .tile .big { font: 600 32px/1.1 var(--num); margin: 6px 0 2px; }
+  .tile .sub { color: var(--text2); font-size: 13px; }
+  .badge { display: inline-flex; align-items: center; gap: 4px; font: 600 12px var(--num); letter-spacing: .06em; text-transform: uppercase;
+           padding: 2px 8px; border-radius: 4px; border: 1px solid currentColor; }
+  .ok { color: var(--green); } .late { color: var(--red); } .doing { color: var(--amber); }
+
+  /* Board */
+  .board { display: grid; grid-template-columns: repeat(4, minmax(250px, 1fr)); gap: 12px; overflow-x: auto; padding-bottom: 6px; }
+  .list { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 10px; min-height: 120px; }
+  .list h3 { font: 600 15px var(--num); letter-spacing: .1em; text-transform: uppercase; margin: 4px 6px 2px; display: flex; justify-content: space-between; }
+  .list .lsub { color: var(--text2); font-size: 12px; margin: 0 6px 10px; min-height: 1em; }
+  .card { background: var(--card); border: 1px solid var(--line); border-left: 3px solid var(--line); border-radius: 8px; padding: 9px 11px; margin-bottom: 8px; }
+  .card.c-done { border-left-color: var(--green); } .card.c-doing { border-left-color: var(--amber); }
+  .card.is-late { border-left-color: var(--red); }
+  .card .t { font-weight: 500; }
+  .card .t a { text-decoration: none; } .card .t a:hover { text-decoration: underline; }
+  .card .n { color: var(--text2); font: 13px var(--num); margin-right: 4px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 7px; }
+  .chip { font: 500 12px var(--num); letter-spacing: .04em; color: var(--text2); background: #1d1d1d; border-radius: 4px; padding: 1px 6px; }
+  .chip a { text-decoration: none; } .chip a:hover { text-decoration: underline; }
+  .chip.late { color: var(--red); background: #2a0d0b; } .chip.doing { color: var(--amber); background: #2a1f08; } .chip.ok { color: var(--green); background: #0c2413; }
+  .card .why { color: var(--amber); font-size: 12px; margin-top: 5px; }
+  .card .doc { color: var(--text2); font-size: 12px; margin-top: 5px; }
+  .more { width: 100%; background: none; border: 1px dashed var(--line); color: var(--text2); border-radius: 8px; padding: 8px; font: 13px var(--num); cursor: pointer; }
+
+  /* Timeline */
+  .legend { display: flex; flex-wrap: wrap; gap: 16px; color: var(--text2); font-size: 13px; margin-bottom: 10px; }
+  .legend i { display: inline-block; vertical-align: middle; margin-right: 6px; }
+  .sw-plan { width: 22px; height: 8px; border: 1px solid #6a6a6a; border-radius: 4px; }
+  .sw-fc { width: 22px; height: 8px; background: var(--lit); border-radius: 4px; }
+  .sw-late { width: 22px; height: 8px; background: var(--red); border-radius: 4px; }
+  .sw-done { width: 10px; height: 10px; background: var(--green); border-radius: 50%; }
+  .sw-mac { width: 14px; height: 12px; background: #1b1b1b; border: 1px solid #333; }
+  .tl-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); }
+  .tl { position: relative; min-width: 980px; }
+  .tl-row { display: grid; grid-template-columns: 230px 1fr; align-items: center; min-height: 30px; border-bottom: 1px solid #161616; }
+  .tl-row:last-child { border-bottom: 0; }
+  .tl-name { padding: 4px 12px; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .tl-name .n { color: var(--text2); font-family: var(--num); }
+  .tl-group { font: 600 13px var(--num); letter-spacing: .12em; text-transform: uppercase; color: var(--text2); background: #070707; }
+  .tl-track { position: relative; height: 30px; }
+  .bar { position: absolute; height: 8px; border-radius: 4px; }
+  .bar.plan { top: 6px; border: 1px solid #6a6a6a; }
+  .bar.fc { top: 16px; background: var(--lit); }
+  .bar.fc.late { background: var(--red); }
+  .dot { position: absolute; top: 10px; width: 10px; height: 10px; margin-left: -5px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 2px var(--panel); }
+  .diamond { position: absolute; top: 8px; width: 13px; height: 13px; margin-left: -6.5px; transform: rotate(45deg); }
+  .diamond.plan { border: 2px solid #8a8a8a; background: var(--panel); }
+  .diamond.fc { background: var(--magenta); box-shadow: 0 0 0 2px var(--panel); }
+  .diamond.fc.late { background: var(--red); }
+  .overlay { position: absolute; top: 0; bottom: 0; left: 230px; right: 0; pointer-events: none; }
+  .mac { position: absolute; top: 0; bottom: 0; background: rgba(255,255,255,.045); border-left: 1px solid #222; border-right: 1px solid #222; }
+  .gridline { position: absolute; top: 0; bottom: 0; border-left: 1px solid #161616; }
+  .today { position: absolute; top: 0; bottom: 0; border-left: 2px solid var(--green); }
+  .today span, .deadline span { position: absolute; top: 2px; left: 4px; font: 600 11px var(--num); letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
+  .today span { color: var(--green); }
+  .deadline { position: absolute; top: 0; bottom: 0; border-left: 2px dashed var(--amber); }
+  .deadline span { color: var(--amber); top: 2px; }
+  .axis .tl-track { height: 44px; }
+  .tick { position: absolute; top: 24px; font: 12px var(--num); color: var(--text2); transform: translateX(-50%); white-space: nowrap; }
+  .hit { position: absolute; top: 0; bottom: 0; cursor: default; }
+
+  #tip { position: fixed; pointer-events: none; z-index: 10; background: #1a1a1a; border: 1px solid #333; border-radius: 8px; padding: 8px 10px;
+         font-size: 13px; max-width: 300px; display: none; box-shadow: 0 6px 20px rgba(0,0,0,.6); }
+  #tip b { font-family: var(--num); letter-spacing: .03em; }
+  #tip .r { color: var(--text2); }
+
+  /* Pace */
+  .pace { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .spark { display: flex; align-items: flex-end; gap: 2px; height: 110px; padding: 8px 0 0; border-bottom: 1px solid var(--line); }
+  .spark div { flex: 1; background: var(--lit); border-radius: 3px 3px 0 0; min-height: 0; position: relative; }
+  .spark div.recent { background: var(--lit); } .spark div.old { background: #5a5a5a; }
+  .spark div.zero { background: #222; height: 2px !important; border-radius: 0; }
+  .spark-axis { display: flex; justify-content: space-between; color: var(--text2); font: 12px var(--num); margin-top: 4px; }
+
+  .cols3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  ul.plain { margin: 0; padding-left: 18px; color: #d8d8d8; font-size: 14px; }
+  ul.plain li { margin: 4px 0; }
+  .note { color: var(--text2); font-size: 13px; max-width: 900px; }
+  @media (max-width: 900px) {
+    main { padding: 14px 12px 40px; } header { padding: 14px 12px; }
+    .board { grid-template-columns: repeat(4, 82vw); scroll-snap-type: x mandatory; } .list { scroll-snap-align: start; }
+    .pace, .cols3 { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <img src="logo.svg" alt="MACH DAEMON">
+  <h1>Roadmap to the public MVP</h1>
+  <div class="meta" id="meta"></div>
+</header>
+<main>
+  <div class="tiles" id="tiles"></div>
+
+  <h2>Board</h2>
+  <div class="board" id="board"></div>
+
+  <h2>Timeline, forecast from the pace</h2>
+  <div class="legend">
+    <span><i class="sw-plan"></i>Planned week (docs/15)</span>
+    <span><i class="sw-fc"></i>Forecast</span>
+    <span><i class="sw-late"></i>Forecast past plan</span>
+    <span><i class="sw-done"></i>Done (PR merged)</span>
+    <span><i class="sw-mac"></i>Mac weekend (iPhone work)</span>
+  </div>
+  <div class="tl-wrap"><div class="tl" id="tl"></div></div>
+
+  <h2>Pace</h2>
+  <div class="pace">
+    <div class="tile" id="paceTile"></div>
+    <div class="tile">
+      <div class="label">Budgeted hours finished per day</div>
+      <div class="spark" id="spark"></div>
+      <div class="spark-axis" id="sparkAxis"></div>
+    </div>
+  </div>
+
+  <h2>Open items</h2>
+  <div class="cols3">
+    <div class="tile"><div class="label">Decisions needed (docs/15)</div><ul class="plain" id="decisions"></ul></div>
+    <div class="tile"><div class="label">Open questions (docs/14 §7)</div><ul class="plain" id="questions"></ul></div>
+    <div class="tile"><div class="label">Risks (docs/14 §8)</div><ul class="plain" id="risks"></ul></div>
+  </div>
+
+  <h2>How this page works</h2>
+  <p class="note" id="how"></p>
+</main>
+<div id="tip"></div>
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const md = (s) => esc(s).replace(/~~(.*?)~~/g, '<s>$1</s>');
+const DAY = 86400000, ms = (d) => Date.parse(d + 'T00:00:00Z');
+const fmt = (d) => d ? new Date(ms(d)).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' }) : '—';
+const h = (n) => (Math.round(n * 10) / 10) + ' h';
+const relShort = (r) => r ? r.replace(' (public)', '') : '';
+
+fetch('data.json', { cache: 'no-store' }).then((r) => r.json()).then(render).catch((e) => {
+  document.querySelector('main').innerHTML = '<p class="note">Could not load data.json: ' + esc(e.message) + '</p>';
+});
+
+function slipBadge(days) {
+  if (days == null) return '<span class="badge">No pace yet</span>';
+  if (days > 0) return `<span class="badge late">▲ ${days} d late</span>`;
+  if (days < 0) return `<span class="badge ok">● ${-days} d early</span>`;
+  return '<span class="badge ok">● On plan</span>';
+}
+
+function render(d) {
+  const gen = new Date(d.generated);
+  $('meta').textContent = 'Updated ' + gen.toLocaleString('en-GB', { timeZone: 'Asia/Dhaka', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) + ' BDT';
+
+  // Tiles: one per release + pace
+  $('tiles').innerHTML = d.releases.map((r) => `
+    <div class="tile">
+      <div class="label">${esc(r.title)}</div>
+      <div class="big">${fmt(r.forecast)}</div>
+      <div class="sub">Forecast · plan ${fmt(r.plan)}</div>
+      <div style="margin-top:8px">${slipBadge(r.slipDays)}</div>
+      <div class="sub" style="margin-top:8px">${r.derived ? esc(r.derived)
+        : `${h(r.hoursLeft)} left · ${r.open} of ${r.total} open${r.buffer != null ? ` · buffer ${h(r.buffer)} (not counted as work)` : ''}`}</div>
+    </div>`).join('') + `
+    <div class="tile">
+      <div class="label">Pace (weighted)</div>
+      <div class="big">${d.pace.hoursPerDay} h/day</div>
+      <div class="sub">≈ ${d.pace.hoursPerWeek} h/week of budgeted work</div>
+    </div>`;
+
+  // Board
+  const by = Object.fromEntries(d.columns.map((c) => [c.id, []]));
+  for (const c of d.cards) by[c.column].push(c);
+  by.done.sort((a, b) => (b.doneDate || '').localeCompare(a.doneDate || '') || (b.number || 0) - (a.number || 0));
+  for (const id of ['backlog', 'week', 'doing']) by[id].sort((a, b) => (a.forecastEnd || '9').localeCompare(b.forecastEnd || '9') || a.number - b.number);
+  $('board').innerHTML = d.columns.map((col) => {
+    const cards = by[col.id];
+    const left = cards.reduce((s, c) => s + c.hoursLeft, 0);
+    const limit = col.id === 'done' ? 8 : Infinity;
+    const body = cards.map((c, i) => card(c, i >= limit)).join('') +
+      (cards.length > limit ? `<button class="more" onclick="this.parentElement.querySelectorAll('.card[hidden]').forEach(e=>e.hidden=false);this.remove()">Show ${cards.length - limit} more</button>` : '');
+    const sub = col.id === 'week' ? (col.sub ? esc(col.sub) : 'No week in docs/15 now') :
+      col.id === 'done' ? `${cards.length} cards` : `${cards.length} cards · ${h(left)} left`;
+    return `<section class="list"><h3>${esc(col.title)}<span class="label">${cards.length}</span></h3><div class="lsub">${sub}</div>${body || '<div class="lsub">Empty</div>'}</section>`;
+  }).join('');
+
+  timeline(d);
+  pace(d);
+  $('decisions').innerHTML = d.decisions.map((x) => `<li>${md(x)}</li>`).join('') || '<li>None</li>';
+  $('questions').innerHTML = d.openQuestions.map((x) => `<li>${md(x)}</li>`).join('') || '<li>None</li>';
+  $('risks').innerHTML = d.risks.map((x) => `<li>${md(x)}</li>`).join('') || '<li>None</li>';
+  $('how').innerHTML = `Rebuilt by GitHub Actions in <b>${esc(d.repo)}</b> on every push to main and every issue or milestone change.
+    <b>Status</b> comes from the Status table in docs/15 (it wins over issue state); issues it doesn't list use open/closed.
+    <b>Doing</b> = docs/15 says part done, an open PR mentions the issue, the issue has the <i>doing</i> label, or it is assigned.
+    <b>This week</b> = issues named under the current (or next) week in docs/15's Order of work.
+    <b>Work left</b> = each block's hour budget from docs/14 §4 (split evenly when a block has several issues); a part-done block counts its whole budget unless its docs/15 row says “~N h left”. Buffers aren't counted as work.
+    <b>Pace</b> = budgeted hours of finished blocks, credited on the day their PR merged, over the last ${d.settings.rateWindowDays} days (at least ${d.settings.rateMinDays}, never before the first merge on main); the last ${d.settings.recentDays} days count ×${d.settings.recentWeight}.
+    <b>Forecast</b> = the open blocks laid end to end at that pace from today (v0.1 first, then in-progress, then by planned week). Play production = v0.1 forecast + the closed test.`;
+}
+
+function card(c, hidden) {
+  const chips = [];
+  if (c.release) chips.push(`<span class="chip">${esc(relShort(c.release))}</span>`);
+  if (c.column !== 'done' && c.hoursLeft > 0) chips.push(`<span class="chip">${h(c.hoursLeft)}${c.hoursLeft < c.budget ? ' of ' + h(c.budget) : ''}</span>`);
+  if (c.column === 'done' && c.budget > 0) chips.push(`<span class="chip ok">✓ ${h(c.budget)}</span>`);
+  if (c.plannedWeeks.length && c.plannedWeeks[0] !== relShort(c.release)) chips.push(`<span class="chip">${esc(c.plannedWeeks.length > 1 ? c.plannedWeeks[0] + '–' + c.plannedWeeks.at(-1).replace('Week ', '') : c.plannedWeeks[0])}</span>`);
+  if (c.forecastEnd) chips.push(`<span class="chip ${c.late ? 'late' : ''}">${c.late ? '▲ ' : ''}ETA ${fmt(c.forecastEnd)}</span>`);
+  if (c.doneDate) chips.push(`<span class="chip ok">Done ${fmt(c.doneDate)}</span>`);
+  for (const p of c.prs || []) if (p.merged) chips.push(`<span class="chip"><a href="${esc(p.url)}">PR #${p.number}</a></span>`);
+  const title = c.url ? `<a href="${esc(c.url)}">${esc(c.title)}</a>` : esc(c.title);
+  return `<div class="card c-${c.column}${c.late ? ' is-late' : ''}"${hidden ? ' hidden' : ''}>
+    <div class="t">${c.number ? `<span class="n">#${c.number}</span>` : ''}${title}</div>
+    ${c.why && c.why.length ? `<div class="why">● ${esc(c.why.join(' · '))}</div>` : ''}
+    ${c.column === 'doing' && c.docStatus ? `<div class="doc">${esc(c.docStatus)}</div>` : ''}
+    <div class="chips">${chips.join('')}</div></div>`;
+}
+
+function timeline(d) {
+  const tip = $('tip');
+  const rows = d.cards.filter((c) => c.budget > 0 || (c.column === 'done' && c.number));
+  const dates = [d.today, d.pace.windowStart, ...d.releases.flatMap((r) => [r.plan, r.forecast]),
+    ...rows.flatMap((c) => [c.plannedStart, c.plannedEnd, c.forecastEnd, c.doneDate])].filter(Boolean).sort();
+  const start = ms(dates[0]) - 2 * DAY, end = ms(dates.at(-1)) + 4 * DAY, span = end - start;
+  const x = (dt, plusDay = 0) => ((ms(dt) + plusDay * DAY - start) / span * 100);
+  const pct = (v) => Math.max(0, Math.min(100, v)).toFixed(3) + '%';
+  const tipAttr = (lines) => ` data-tip="${esc(JSON.stringify(lines))}"`;
+
+  // Axis ticks: every Monday-ish week start
+  let ticks = '';
+  for (let t = start + DAY; t < end; t += DAY) {
+    const dd = new Date(t);
+    if (dd.getUTCDay() === 1) ticks += `<span class="tick" style="left:${pct((t - start) / span * 100)}">${dd.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' })}</span>`;
+  }
+  let html = `<div class="tl-row axis"><div class="tl-name label">Block</div><div class="tl-track">${ticks}</div></div>`;
+
+  const relRow = (r) => {
+    const parts = [];
+    if (r.plan) parts.push(`<span class="diamond plan" style="left:${pct(x(r.plan, .5))}"></span>`);
+    if (r.forecast) parts.push(`<span class="diamond fc ${r.slipDays > 0 ? 'late' : ''}" style="left:${pct(x(r.forecast, .5))}"></span>`);
+    const lo = [r.plan, r.forecast].filter(Boolean).sort();
+    const tipLines = [r.title, `Plan ${fmt(r.plan)} · forecast ${fmt(r.forecast)}`, r.slipDays == null ? '' : r.slipDays > 0 ? `${r.slipDays} days late` : r.slipDays < 0 ? `${-r.slipDays} days early` : 'On plan'];
+    const hit = lo.length ? `<span class="hit" style="left:${pct(x(lo[0]) - 1)};width:${pct(x(lo.at(-1), 1) - x(lo[0]) + 2)}"${tipAttr(tipLines)}></span>` : '';
+    return `<div class="tl-row"><div class="tl-name"><b>◆ ${esc(r.title)}</b></div><div class="tl-track">${parts.join('')}${hit}</div></div>`;
+  };
+
+  const groups = [...new Set(rows.map((c) => c.release || 'Other'))];
+  const order = (r) => { const i = d.settings.releaseMilestones.indexOf(r); return i < 0 ? 9 : i; };
+  groups.sort((a, b) => order(a) - order(b));
+  for (const g of groups) {
+    html += `<div class="tl-row tl-group"><div class="tl-name">${esc(g)}</div><div></div></div>`;
+    const rs = rows.filter((c) => (c.release || 'Other') === g).sort((a, b) =>
+      (a.column === 'done') - (b.column === 'done') ? ((a.column === 'done') ? -1 : 1) :
+      (a.doneDate || a.forecastStart || '9').localeCompare(b.doneDate || b.forecastStart || '9') || (a.number - b.number));
+    for (const c of rs) {
+      let track = '';
+      if (c.plannedStart) track += `<span class="bar plan" style="left:${pct(x(c.plannedStart))};width:${pct(x(c.plannedEnd, 1) - x(c.plannedStart))}"></span>`;
+      if (c.forecastEnd) track += `<span class="bar fc ${c.late ? 'late' : ''}" style="left:${pct(x(c.forecastStart))};width:${pct(Math.max(.4, x(c.forecastEnd) - x(c.forecastStart)))}"></span>`;
+      if (c.doneDate) track += `<span class="dot" style="left:${pct(x(c.doneDate, .5))}"></span>`;
+      const lines = [`#${c.number} ${c.title}`,
+        c.column === 'done' ? `Done ${fmt(c.doneDate)}${c.budget ? ' · ' + h(c.budget) : ''}` : `${h(c.hoursLeft)} left · ${c.column === 'week' ? 'this week' : c.column}`,
+        c.plannedStart ? `Planned ${fmt(c.plannedStart)} – ${fmt(c.plannedEnd)} (${c.plannedWeeks.join(', ')})` : 'Not in a docs/15 week',
+        c.forecastEnd ? `Forecast ${fmt(c.forecastStart)} – ${fmt(c.forecastEnd)}${c.late ? ' · past plan' : ''}` : ''];
+      track += `<span class="hit" style="left:0;right:0"${tipAttr(lines)}></span>`;
+      html += `<div class="tl-row"><div class="tl-name" title="${esc(c.title)}"><span class="n">#${c.number}</span> ${esc(c.title)}</div><div class="tl-track">${track}</div></div>`;
+    }
+    const rel = d.releases.find((r) => r.title === g);
+    if (rel) html += relRow(rel);
+  }
+  for (const r of d.releases.filter((r) => !groups.includes(r.title))) html += relRow(r);
+
+  let overlay = '';
+  for (const m of d.macWeekends) overlay += `<div class="mac" style="left:${pct(x(m.start))};width:${pct(x(m.end, 1) - x(m.start))}" title="${esc(m.label)}"></div>`;
+  for (const dl of d.deadlines) overlay += `<div class="deadline" style="left:${pct(x(dl.date, .5))}"><span>${esc(dl.label)} ${fmt(dl.date)}</span></div>`;
+  overlay += `<div class="today" style="left:${pct(x(d.today, .5))}"><span>Today</span></div>`;
+  $('tl').innerHTML = `<div class="overlay">${overlay}</div>` + html;
+
+  $('tl').addEventListener('mousemove', (e) => {
+    const t = e.target.closest('[data-tip]');
+    if (!t) { tip.style.display = 'none'; return; }
+    const lines = JSON.parse(t.dataset.tip).filter(Boolean);
+    tip.innerHTML = `<b>${esc(lines[0])}</b>` + lines.slice(1).map((l) => `<div class="r">${esc(l)}</div>`).join('');
+    tip.style.display = 'block';
+    const w = tip.offsetWidth;
+    tip.style.left = Math.min(e.clientX + 14, innerWidth - w - 8) + 'px';
+    tip.style.top = (e.clientY + 14) + 'px';
+  });
+  $('tl').addEventListener('mouseleave', () => (tip.style.display = 'none'));
+}
+
+function pace(d) {
+  const p = d.pace;
+  const max = Math.max(1, ...p.perDay.map((x) => x.hours));
+  const recentFrom = new Date(ms(d.today) - (d.settings.recentDays - 1) * DAY).toISOString().slice(0, 10);
+  $('spark').innerHTML = p.perDay.map((x) => {
+    const recent = x.date >= recentFrom;
+    return `<div class="${x.hours ? (recent ? 'recent' : 'old') : 'zero'}" style="height:${(x.hours / max * 100).toFixed(1)}%" title="${fmt(x.date)}: ${h(x.hours)}${recent ? ' (×' + d.settings.recentWeight + ')' : ''}"></div>`;
+  }).join('');
+  $('sparkAxis').innerHTML = `<span>${fmt(p.windowStart)}</span><span>bright = last ${d.settings.recentDays} days (×${d.settings.recentWeight})</span><span>${fmt(d.today)}</span>`;
+  const credited = p.credits.reduce((s, c) => s + c.hours, 0);
+  $('paceTile').innerHTML = `<div class="label">Pace</div>
+    <div class="big">${p.hoursPerDay} h/day</div>
+    <div class="sub">≈ ${p.hoursPerWeek} h/week · ${h(credited)} of budgeted work finished in a ${p.days}-day window from ${fmt(p.windowStart)}</div>
+    <ul class="plain" style="margin-top:10px">${p.credits.map((c) => `<li>${esc(c.key)} · ${h(c.hours)} · ${fmt(c.date)}</li>`).join('') || '<li>Nothing finished yet</li>'}</ul>`;
+}
+</script>
+</body>
+</html>
