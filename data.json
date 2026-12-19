@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T15:51:33.812Z",
+ "generated": "2026-12-19T16:00:43.111Z",
  "today": "2026-12-19",
  "repo": "josef-ami/mach-daemon",
  "settings": {
@@ -227,8 +227,8 @@
    "why": [
     "docs/15: part done"
    ],
-   "docStatus": "Done; cloud sync left",
-   "docBlock": "Vehicle picker (Warm-up's Vehicle row; no Garage tab since 19 Dec)",
+   "docStatus": "Done 19 Dec; cloud sync left",
+   "docBlock": "Garage: picker in the Warm-up, add/edit/delete any vehicle (Bike/Car, cc or electric kW, live board class), plain-text garage.txt; runs record kind and size",
    "budget": 3,
    "hoursLeft": 3,
    "prs": [
