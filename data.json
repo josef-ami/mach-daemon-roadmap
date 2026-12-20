@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T03:16:26.988Z",
+ "generated": "2026-12-20T12:44:50.114Z",
  "today": "2026-12-20",
  "repo": "josef-ami/mach-daemon",
  "settings": {
@@ -14,8 +14,8 @@
   ]
  },
  "pace": {
-  "hoursPerDay": 4.36,
-  "hoursPerWeek": 30.5,
+  "hoursPerDay": 4.79,
+  "hoursPerWeek": 33.5,
   "windowStart": "2026-12-14",
   "days": 7,
   "perDay": [
@@ -41,7 +41,7 @@
    },
    {
     "date": "2026-12-19",
-    "hours": 30.5
+    "hours": 33.5
    },
    {
     "date": "2026-12-20",
@@ -53,6 +53,11 @@
     "date": "2026-12-19",
     "hours": 12,
     "key": "#23"
+   },
+   {
+    "date": "2026-12-19",
+    "hours": 3,
+    "key": "#24"
    },
    {
     "date": "2026-12-19",
@@ -189,8 +194,8 @@
    "release": "v0.1 (public)",
    "column": "done",
    "why": [],
-   "docStatus": "Done 19 Dec; Supabase project live in Mumbai (ap-south-1, chosen by measured latency from Dhaka: ~40 ms vs Singapore ~53, Ireland ~170), all 6 migrations applied. Sign-in and run sync built 19 Dec: Warm-up's Sync row → email → emailed code → handle; every run uploads after it stops (file to the private bucket, numbers, timed track, vehicle), \"only me\", retries without duplicates",
-   "docBlock": "Backend (server/): schema, RLS, privacy-zone trimming, storage policies, tested on PostGIS; RunUpload on the phone side",
+   "docStatus": "Done 19 Dec; Supabase project live in Mumbai (ap-south-1, chosen by measured latency from Dhaka: ~40 ms vs Singapore ~53, Ireland ~170), all migrations in server/ applied. Sign-in and run sync built 19 Dec: Warm-up's Sync row → email → emailed code → handle; every run uploads after it stops (file to the private bucket, numbers, timed track, vehicle), \"only me\", retries without duplicates. 20 Dec: per-run visibility (Only me / Followers / Public) and spoof-review reasons on Debrief, opt-in boards waiver screen, privacy zones map screen",
+   "docBlock": "Backend (server/): schema, RLS, privacy-zone trimming, storage policies, tested on PostGIS; RunUpload on the phone side; visibility, waiver, privacy zones UI",
    "budget": 12,
    "hoursLeft": 0,
    "prs": [
@@ -226,14 +231,12 @@
    "url": "https://github.com/josef-ami/mach-daemon/issues/24",
    "issueState": "open",
    "release": "v0.1 (public)",
-   "column": "doing",
-   "why": [
-    "docs/15: part done"
-   ],
-   "docStatus": "Done 19 Dec; cloud sync left",
-   "docBlock": "Garage: picker in the Warm-up, add/edit/delete any vehicle (Bike/Car, cc or electric kW, live board class), plain-text garage.txt; runs record kind and size",
+   "column": "done",
+   "why": [],
+   "docStatus": "Done (19 Dec phone, 20 Dec cloud sync)",
+   "docBlock": "Garage: picker in the Warm-up, add/edit/delete any vehicle (Bike/Car, cc or electric kW, live board class), plain-text garage.txt; runs record kind and size; cloud sync (pull on sign-in, push add/edit/delete)",
    "budget": 3,
-   "hoursLeft": 3,
+   "hoursLeft": 0,
    "prs": [
     {
      "number": 46,
@@ -243,7 +246,7 @@
    ],
    "openPRs": [],
    "labels": [],
-   "doneDate": null,
+   "doneDate": "2026-12-19",
    "lastWorkDate": null,
    "plannedStart": "2026-12-27",
    "plannedEnd": "2027-01-02",
@@ -251,8 +254,8 @@
     "Week 2"
    ],
    "weekIndex": 1,
-   "forecastStart": "2026-12-20",
-   "forecastEnd": "2026-12-21",
+   "forecastStart": null,
+   "forecastEnd": null,
    "late": false
   },
   {
@@ -334,7 +337,7 @@
    ],
    "weekIndex": 2,
    "forecastStart": "2026-12-22",
-   "forecastEnd": "2026-12-24",
+   "forecastEnd": "2026-12-23",
    "late": false
   },
   {
@@ -374,8 +377,8 @@
     "Week 3"
    ],
    "weekIndex": 2,
-   "forecastStart": "2026-12-23",
-   "forecastEnd": "2026-12-25",
+   "forecastStart": "2026-12-22",
+   "forecastEnd": "2026-12-24",
    "late": false
   },
   {
@@ -430,8 +433,8 @@
     "Week 4"
    ],
    "weekIndex": 3,
-   "forecastStart": "2026-12-27",
-   "forecastEnd": "2026-12-29",
+   "forecastStart": "2026-12-26",
+   "forecastEnd": "2026-12-28",
    "late": false
   },
   {
@@ -461,8 +464,8 @@
     "Week 4"
    ],
    "weekIndex": 0,
-   "forecastStart": "2026-12-24",
-   "forecastEnd": "2026-12-27",
+   "forecastStart": "2026-12-23",
+   "forecastEnd": "2026-12-26",
    "late": false
   },
   {
@@ -489,8 +492,8 @@
     "Week 4"
    ],
    "weekIndex": 3,
-   "forecastStart": "2026-12-28",
-   "forecastEnd": "2026-12-30",
+   "forecastStart": "2026-12-27",
+   "forecastEnd": "2026-12-28",
    "late": false
   },
   {
@@ -519,8 +522,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2026-12-29",
-   "forecastEnd": "2026-12-31",
+   "forecastStart": "2026-12-27",
+   "forecastEnd": "2026-12-29",
    "late": false
   },
   {
@@ -549,8 +552,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2026-12-30",
-   "forecastEnd": "2027-01-01",
+   "forecastStart": "2026-12-28",
+   "forecastEnd": "2026-12-30",
    "late": false
   },
   {
@@ -579,8 +582,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2026-12-31",
-   "forecastEnd": "2027-01-01",
+   "forecastStart": "2026-12-29",
+   "forecastEnd": "2026-12-31",
    "late": false
   },
   {
@@ -609,8 +612,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2026-12-31",
-   "forecastEnd": "2027-01-03",
+   "forecastStart": "2026-12-30",
+   "forecastEnd": "2027-01-01",
    "late": false
   },
   {
@@ -637,8 +640,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2027-01-02",
-   "forecastEnd": "2027-01-04",
+   "forecastStart": "2026-12-31",
+   "forecastEnd": "2027-01-02",
    "late": false
   },
   {
@@ -665,8 +668,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2027-01-03",
-   "forecastEnd": "2027-01-04",
+   "forecastStart": "2027-01-01",
+   "forecastEnd": "2027-01-02",
    "late": false
   },
   {
@@ -762,8 +765,8 @@
     "Week 3"
    ],
    "weekIndex": 0,
-   "forecastStart": "2026-12-26",
-   "forecastEnd": "2026-12-28",
+   "forecastStart": "2026-12-25",
+   "forecastEnd": "2026-12-27",
    "late": false
   },
   {
@@ -970,7 +973,7 @@
    "release": null,
    "column": "done",
    "why": [],
-   "docStatus": "Done 19 Dec, migration live; needs the visibility + waiver screens before others' PBs show",
+   "docStatus": "Done 19 Dec, migration live; visibility + waiver screens built 20 Dec (waiver prompt on Leaderboard and Debrief)",
    "budget": 0,
    "hoursLeft": 0,
    "prs": [
@@ -1034,32 +1037,32 @@
    "title": "v0.1 (public)",
    "url": "https://github.com/josef-ami/mach-daemon/milestone/1",
    "plan": "2027-01-16",
-   "forecast": "2026-12-30",
-   "hoursLeft": 40,
-   "hoursDone": 28,
+   "forecast": "2026-12-28",
+   "hoursLeft": 37,
+   "hoursDone": 31,
    "buffer": 12,
-   "open": 8,
+   "open": 7,
    "total": 15,
-   "slipDays": -17
+   "slipDays": -19
   },
   {
    "title": "v0.2",
    "url": "https://github.com/josef-ami/mach-daemon/milestone/2",
    "plan": "2027-01-24",
-   "forecast": "2027-01-04",
+   "forecast": "2027-01-02",
    "hoursLeft": 24.5,
    "hoursDone": 2.5,
    "buffer": 5,
    "open": 6,
    "total": 8,
-   "slipDays": -20
+   "slipDays": -22
   },
   {
    "title": "Play production",
    "plan": "2027-01-30",
-   "forecast": "2027-01-13",
+   "forecast": "2027-01-11",
    "derived": "v0.1 + 14-day closed test",
-   "slipDays": -17
+   "slipDays": -19
   }
  ],
  "weeks": [
