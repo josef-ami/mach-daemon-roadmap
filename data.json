@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T15:13:54.796Z",
+ "generated": "2026-12-20T15:15:16.927Z",
  "today": "2026-12-20",
  "repo": "josef-ami/mach-daemon",
  "settings": {
@@ -14,8 +14,8 @@
   ]
  },
  "pace": {
-  "hoursPerDay": 4.79,
-  "hoursPerWeek": 33.5,
+  "hoursPerDay": 5.5,
+  "hoursPerWeek": 38.5,
   "windowStart": "2026-12-14",
   "days": 7,
   "perDay": [
@@ -45,7 +45,7 @@
    },
    {
     "date": "2026-12-20",
-    "hours": 0
+    "hours": 5
    }
   ],
   "credits": [
@@ -63,6 +63,11 @@
     "date": "2026-12-19",
     "hours": 2.5,
     "key": "#28"
+   },
+   {
+    "date": "2026-12-20",
+    "hours": 5,
+    "key": "#29"
    },
    {
     "date": "2026-12-19",
@@ -190,7 +195,7 @@
    "number": 23,
    "title": "Backend: Supabase schema, auth, run upload, visibility, privacy zones, waiver",
    "url": "https://github.com/josef-ami/mach-daemon/issues/23",
-   "issueState": "open",
+   "issueState": "closed",
    "release": "v0.1 (public)",
    "column": "done",
    "why": [],
@@ -229,7 +234,7 @@
    "number": 24,
    "title": "Profiles + garage",
    "url": "https://github.com/josef-ami/mach-daemon/issues/24",
-   "issueState": "open",
+   "issueState": "closed",
    "release": "v0.1 (public)",
    "column": "done",
    "why": [],
@@ -296,7 +301,7 @@
    ],
    "weekIndex": 2,
    "forecastStart": "2026-12-20",
-   "forecastEnd": "2026-12-23",
+   "forecastEnd": "2026-12-22",
    "late": false
   },
   {
@@ -304,7 +309,7 @@
    "number": 26,
    "title": "Efforts: acceleration times, top speed",
    "url": "https://github.com/josef-ami/mach-daemon/issues/26",
-   "issueState": "open",
+   "issueState": "closed",
    "release": "v0.1 (public)",
    "column": "doing",
    "why": [
@@ -336,7 +341,7 @@
     "Week 3"
    ],
    "weekIndex": 2,
-   "forecastStart": "2026-12-22",
+   "forecastStart": "2026-12-21",
    "forecastEnd": "2026-12-23",
    "late": false
   },
@@ -414,7 +419,7 @@
    "number": 29,
    "title": "Web viewer (Flutter web)",
    "url": "https://github.com/josef-ami/mach-daemon/issues/29",
-   "issueState": "open",
+   "issueState": "closed",
    "release": "v0.1 (public)",
    "column": "done",
    "why": [],
@@ -425,7 +430,7 @@
    "prs": [],
    "openPRs": [],
    "labels": [],
-   "doneDate": null,
+   "doneDate": "2026-12-20",
    "lastWorkDate": null,
    "plannedStart": "2027-01-10",
    "plannedEnd": "2027-01-16",
@@ -465,7 +470,7 @@
    ],
    "weekIndex": 0,
    "forecastStart": "2026-12-23",
-   "forecastEnd": "2026-12-26",
+   "forecastEnd": "2026-12-25",
    "late": false
   },
   {
@@ -492,8 +497,8 @@
     "Week 4"
    ],
    "weekIndex": 3,
-   "forecastStart": "2026-12-26",
-   "forecastEnd": "2026-12-27",
+   "forecastStart": "2026-12-25",
+   "forecastEnd": "2026-12-26",
    "late": false
   },
   {
@@ -522,8 +527,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2026-12-26",
-   "forecastEnd": "2026-12-28",
+   "forecastStart": "2026-12-25",
+   "forecastEnd": "2026-12-27",
    "late": false
   },
   {
@@ -552,8 +557,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2026-12-27",
-   "forecastEnd": "2026-12-29",
+   "forecastStart": "2026-12-26",
+   "forecastEnd": "2026-12-28",
    "late": false
   },
   {
@@ -582,8 +587,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2026-12-28",
-   "forecastEnd": "2026-12-29",
+   "forecastStart": "2026-12-27",
+   "forecastEnd": "2026-12-28",
    "late": false
   },
   {
@@ -612,8 +617,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2026-12-28",
-   "forecastEnd": "2026-12-31",
+   "forecastStart": "2026-12-27",
+   "forecastEnd": "2026-12-30",
    "late": false
   },
   {
@@ -640,8 +645,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2026-12-30",
-   "forecastEnd": "2027-01-01",
+   "forecastStart": "2026-12-29",
+   "forecastEnd": "2026-12-30",
    "late": false
   },
   {
@@ -668,8 +673,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2026-12-31",
-   "forecastEnd": "2027-01-01",
+   "forecastStart": "2026-12-29",
+   "forecastEnd": "2026-12-31",
    "late": false
   },
   {
@@ -765,8 +770,8 @@
     "Week 3"
    ],
    "weekIndex": 0,
-   "forecastStart": "2026-12-25",
-   "forecastEnd": "2026-12-27",
+   "forecastStart": "2026-12-24",
+   "forecastEnd": "2026-12-26",
    "late": false
   },
   {
@@ -1037,32 +1042,32 @@
    "title": "v0.1 (public)",
    "url": "https://github.com/josef-ami/mach-daemon/milestone/1",
    "plan": "2027-01-16",
-   "forecast": "2026-12-27",
+   "forecast": "2026-12-26",
    "hoursLeft": 32,
    "hoursDone": 36,
    "buffer": 12,
    "open": 6,
    "total": 15,
-   "slipDays": -20
+   "slipDays": -21
   },
   {
    "title": "v0.2",
    "url": "https://github.com/josef-ami/mach-daemon/milestone/2",
    "plan": "2027-01-24",
-   "forecast": "2027-01-01",
+   "forecast": "2026-12-31",
    "hoursLeft": 24.5,
    "hoursDone": 2.5,
    "buffer": 5,
    "open": 6,
    "total": 8,
-   "slipDays": -23
+   "slipDays": -24
   },
   {
    "title": "Play production",
    "plan": "2027-01-30",
-   "forecast": "2027-01-10",
+   "forecast": "2027-01-09",
    "derived": "v0.1 + 14-day closed test",
-   "slipDays": -20
+   "slipDays": -21
   }
  ],
  "weeks": [
