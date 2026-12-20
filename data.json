@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T15:24:32.685Z",
+ "generated": "2026-12-20T16:10:46.133Z",
  "today": "2026-12-20",
  "repo": "josef-ami/mach-daemon",
  "settings": {
@@ -893,14 +893,14 @@
    "late": false
   },
   {
-   "key": "Envelope tab (founder's request): PBs per vehicle, best g in every direction over all runs, how you ride, speeds; vehicle \"max\" only from reputable sources (none yet)",
+   "key": "Envelope tab (founder's request): PBs per vehicle, best g in every direction over all runs, how you ride, speeds; vehicle \"max\" only from reputable sources (none yet); independent public Envelope toggle (profiles.envelope_public, waiver-gated, runs stay private)",
    "number": null,
-   "title": "Envelope tab (founder's request): PBs per vehicle, best g in every direction over all runs, how you ride, speeds; vehicle \"max\" only from reputable sources (none yet)",
+   "title": "Envelope tab (founder's request): PBs per vehicle, best g in every direction over all runs, how you ride, speeds; vehicle \"max\" only from reputable sources (none yet); independent public Envelope toggle (profiles.envelope_public, waiver-gated, runs stay private)",
    "url": null,
    "release": null,
    "column": "done",
    "why": [],
-   "docStatus": "Done 19 Dec",
+   "docStatus": "Done 19 Dec (20 Dec public Envelope toggle)",
    "budget": 0,
    "hoursLeft": 0,
    "prs": [
