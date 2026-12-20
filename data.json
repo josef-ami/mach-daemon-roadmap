@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T12:44:50.114Z",
+ "generated": "2026-12-20T15:10:54.253Z",
  "today": "2026-12-20",
  "repo": "josef-ami/mach-daemon",
  "settings": {
@@ -416,12 +416,12 @@
    "url": "https://github.com/josef-ami/mach-daemon/issues/29",
    "issueState": "open",
    "release": "v0.1 (public)",
-   "column": "backlog",
+   "column": "done",
    "why": [],
-   "docStatus": "Not started",
-   "docBlock": "Web viewer, iPhone build",
+   "docStatus": "Done 20 Dec — Flutter web (app/web/, web_shell.dart): Boards (Personal Bests + Class Boards), Runs (chronological + trimmed route map + Envelope + owner visibility), Profiles, Account (OTP sign-in, waiver, privacy zones); no recording on web",
+   "docBlock": "Web viewer",
    "budget": 5,
-   "hoursLeft": 5,
+   "hoursLeft": 0,
    "prs": [],
    "openPRs": [],
    "labels": [],
@@ -433,8 +433,8 @@
     "Week 4"
    ],
    "weekIndex": 3,
-   "forecastStart": "2026-12-26",
-   "forecastEnd": "2026-12-28",
+   "forecastStart": null,
+   "forecastEnd": null,
    "late": false
   },
   {
@@ -447,7 +447,7 @@
    "column": "week",
    "why": [],
    "docStatus": "Not started",
-   "docBlock": "Web viewer, iPhone build",
+   "docBlock": "iPhone build",
    "budget": 10,
    "hoursLeft": 10,
    "prs": [],
@@ -492,8 +492,8 @@
     "Week 4"
    ],
    "weekIndex": 3,
-   "forecastStart": "2026-12-27",
-   "forecastEnd": "2026-12-28",
+   "forecastStart": "2026-12-26",
+   "forecastEnd": "2026-12-27",
    "late": false
   },
   {
@@ -522,8 +522,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2026-12-27",
-   "forecastEnd": "2026-12-29",
+   "forecastStart": "2026-12-26",
+   "forecastEnd": "2026-12-28",
    "late": false
   },
   {
@@ -552,8 +552,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2026-12-28",
-   "forecastEnd": "2026-12-30",
+   "forecastStart": "2026-12-27",
+   "forecastEnd": "2026-12-29",
    "late": false
   },
   {
@@ -582,8 +582,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2026-12-29",
-   "forecastEnd": "2026-12-31",
+   "forecastStart": "2026-12-28",
+   "forecastEnd": "2026-12-29",
    "late": false
   },
   {
@@ -612,8 +612,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2026-12-30",
-   "forecastEnd": "2027-01-01",
+   "forecastStart": "2026-12-28",
+   "forecastEnd": "2026-12-31",
    "late": false
   },
   {
@@ -640,8 +640,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2026-12-31",
-   "forecastEnd": "2027-01-02",
+   "forecastStart": "2026-12-30",
+   "forecastEnd": "2027-01-01",
    "late": false
   },
   {
@@ -668,8 +668,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2027-01-01",
-   "forecastEnd": "2027-01-02",
+   "forecastStart": "2026-12-31",
+   "forecastEnd": "2027-01-01",
    "late": false
   },
   {
@@ -1037,32 +1037,32 @@
    "title": "v0.1 (public)",
    "url": "https://github.com/josef-ami/mach-daemon/milestone/1",
    "plan": "2027-01-16",
-   "forecast": "2026-12-28",
-   "hoursLeft": 37,
-   "hoursDone": 31,
+   "forecast": "2026-12-27",
+   "hoursLeft": 32,
+   "hoursDone": 36,
    "buffer": 12,
-   "open": 7,
+   "open": 6,
    "total": 15,
-   "slipDays": -19
+   "slipDays": -20
   },
   {
    "title": "v0.2",
    "url": "https://github.com/josef-ami/mach-daemon/milestone/2",
    "plan": "2027-01-24",
-   "forecast": "2027-01-02",
+   "forecast": "2027-01-01",
    "hoursLeft": 24.5,
    "hoursDone": 2.5,
    "buffer": 5,
    "open": 6,
    "total": 8,
-   "slipDays": -22
+   "slipDays": -23
   },
   {
    "title": "Play production",
    "plan": "2027-01-30",
-   "forecast": "2027-01-11",
+   "forecast": "2027-01-10",
    "derived": "v0.1 + 14-day closed test",
-   "slipDays": -19
+   "slipDays": -20
   }
  ],
  "weeks": [
