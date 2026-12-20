@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T15:15:34.023Z",
+ "generated": "2026-12-20T15:15:51.855Z",
  "today": "2026-12-20",
  "repo": "josef-ami/mach-daemon",
  "settings": {
@@ -14,8 +14,8 @@
   ]
  },
  "pace": {
-  "hoursPerDay": 5.5,
-  "hoursPerWeek": 38.5,
+  "hoursPerDay": 7.5,
+  "hoursPerWeek": 52.5,
   "windowStart": "2026-12-14",
   "days": 7,
   "perDay": [
@@ -41,7 +41,7 @@
    },
    {
     "date": "2026-12-19",
-    "hours": 33.5
+    "hours": 47.5
    },
    {
     "date": "2026-12-20",
@@ -58,6 +58,21 @@
     "date": "2026-12-19",
     "hours": 3,
     "key": "#24"
+   },
+   {
+    "date": "2026-12-19",
+    "hours": 9,
+    "key": "#25"
+   },
+   {
+    "date": "2026-12-19",
+    "hours": 2,
+    "key": "#26"
+   },
+   {
+    "date": "2026-12-19",
+    "hours": 3,
+    "key": "#27"
    },
    {
     "date": "2026-12-19",
@@ -274,10 +289,10 @@
    "why": [
     "docs/15: part done"
    ],
-   "docStatus": "Done 19 Dec, tested on PostGIS; real segments wait for the founder's GPX",
-   "docBlock": "Segments, matching, efforts, boards (database); seed import tool",
+   "docStatus": "Done 19 Dec, tested on PostGIS; real segments wait for the founder's GPX (~1 h left)",
+   "docBlock": "Segments: PostGIS matching + seed import tool",
    "budget": 10,
-   "hoursLeft": 10,
+   "hoursLeft": 1,
    "prs": [
     {
      "number": 60,
@@ -293,7 +308,7 @@
    "openPRs": [],
    "labels": [],
    "doneDate": null,
-   "lastWorkDate": null,
+   "lastWorkDate": "2026-12-19",
    "plannedStart": "2027-01-03",
    "plannedEnd": "2027-01-09",
    "plannedWeeks": [
@@ -301,7 +316,7 @@
    ],
    "weekIndex": 2,
    "forecastStart": "2026-12-20",
-   "forecastEnd": "2026-12-22",
+   "forecastEnd": "2026-12-21",
    "late": false
   },
   {
@@ -311,29 +326,22 @@
    "url": "https://github.com/josef-ami/mach-daemon/issues/26",
    "issueState": "closed",
    "release": "v0.1 (public)",
-   "column": "doing",
-   "why": [
-    "docs/15: part done"
-   ],
-   "docStatus": "Done 19 Dec, tested on PostGIS; real segments wait for the founder's GPX",
-   "docBlock": "Segments, matching, efforts, boards (database); seed import tool",
+   "column": "done",
+   "why": [],
+   "docStatus": "Done 19 Dec — server trigger writes efforts from uploaded Debrief numbers",
+   "docBlock": "Efforts: acceleration times, quarter mile, top speed",
    "budget": 2,
-   "hoursLeft": 2,
+   "hoursLeft": 0,
    "prs": [
     {
      "number": 60,
      "url": "https://github.com/josef-ami/mach-daemon/pull/60",
      "merged": true
-    },
-    {
-     "number": 62,
-     "url": "https://github.com/josef-ami/mach-daemon/pull/62",
-     "merged": true
     }
    ],
    "openPRs": [],
    "labels": [],
-   "doneDate": null,
+   "doneDate": "2026-12-19",
    "lastWorkDate": null,
    "plannedStart": "2027-01-03",
    "plannedEnd": "2027-01-09",
@@ -341,8 +349,8 @@
     "Week 3"
    ],
    "weekIndex": 2,
-   "forecastStart": "2026-12-21",
-   "forecastEnd": "2026-12-23",
+   "forecastStart": null,
+   "forecastEnd": null,
    "late": false
   },
   {
@@ -356,34 +364,29 @@
    "why": [
     "docs/15: part done"
    ],
-   "docStatus": "Done 19 Dec, tested on PostGIS; real segments wait for the founder's GPX",
-   "docBlock": "Segments, matching, efforts, boards (database); seed import tool",
+   "docStatus": "Done 20 Dec in database (public.boards) and web viewer (78349c7); mobile class-boards UI left (~2 h left)",
+   "docBlock": "Boards by class",
    "budget": 5,
-   "hoursLeft": 5,
+   "hoursLeft": 2,
    "prs": [
     {
      "number": 60,
      "url": "https://github.com/josef-ami/mach-daemon/pull/60",
-     "merged": true
-    },
-    {
-     "number": 62,
-     "url": "https://github.com/josef-ami/mach-daemon/pull/62",
      "merged": true
     }
    ],
    "openPRs": [],
    "labels": [],
    "doneDate": null,
-   "lastWorkDate": null,
+   "lastWorkDate": "2026-12-19",
    "plannedStart": "2027-01-03",
    "plannedEnd": "2027-01-09",
    "plannedWeeks": [
     "Week 3"
    ],
    "weekIndex": 2,
-   "forecastStart": "2026-12-22",
-   "forecastEnd": "2026-12-24",
+   "forecastStart": "2026-12-20",
+   "forecastEnd": "2026-12-21",
    "late": false
   },
   {
@@ -469,8 +472,8 @@
     "Week 4"
    ],
    "weekIndex": 0,
-   "forecastStart": "2026-12-23",
-   "forecastEnd": "2026-12-25",
+   "forecastStart": "2026-12-20",
+   "forecastEnd": "2026-12-22",
    "late": false
   },
   {
@@ -497,8 +500,8 @@
     "Week 4"
    ],
    "weekIndex": 3,
-   "forecastStart": "2026-12-25",
-   "forecastEnd": "2026-12-26",
+   "forecastStart": "2026-12-22",
+   "forecastEnd": "2026-12-23",
    "late": false
   },
   {
@@ -527,8 +530,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2026-12-25",
-   "forecastEnd": "2026-12-27",
+   "forecastStart": "2026-12-22",
+   "forecastEnd": "2026-12-24",
    "late": false
   },
   {
@@ -557,8 +560,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2026-12-26",
-   "forecastEnd": "2026-12-28",
+   "forecastStart": "2026-12-23",
+   "forecastEnd": "2026-12-24",
    "late": false
   },
   {
@@ -587,8 +590,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2026-12-27",
-   "forecastEnd": "2026-12-28",
+   "forecastStart": "2026-12-23",
+   "forecastEnd": "2026-12-24",
    "late": false
   },
   {
@@ -617,8 +620,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2026-12-27",
-   "forecastEnd": "2026-12-30",
+   "forecastStart": "2026-12-23",
+   "forecastEnd": "2026-12-25",
    "late": false
   },
   {
@@ -645,8 +648,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2026-12-29",
-   "forecastEnd": "2026-12-30",
+   "forecastStart": "2026-12-24",
+   "forecastEnd": "2026-12-26",
    "late": false
   },
   {
@@ -673,8 +676,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2026-12-29",
-   "forecastEnd": "2026-12-31",
+   "forecastStart": "2026-12-25",
+   "forecastEnd": "2026-12-26",
    "late": false
   },
   {
@@ -770,8 +773,8 @@
     "Week 3"
    ],
    "weekIndex": 0,
-   "forecastStart": "2026-12-24",
-   "forecastEnd": "2026-12-26",
+   "forecastStart": "2026-12-21",
+   "forecastEnd": "2026-12-22",
    "late": false
   },
   {
@@ -1042,32 +1045,32 @@
    "title": "v0.1 (public)",
    "url": "https://github.com/josef-ami/mach-daemon/milestone/1",
    "plan": "2027-01-16",
-   "forecast": "2026-12-26",
-   "hoursLeft": 32,
-   "hoursDone": 36,
+   "forecast": "2026-12-23",
+   "hoursLeft": 18,
+   "hoursDone": 38,
    "buffer": 12,
-   "open": 6,
+   "open": 5,
    "total": 15,
-   "slipDays": -21
+   "slipDays": -24
   },
   {
    "title": "v0.2",
    "url": "https://github.com/josef-ami/mach-daemon/milestone/2",
    "plan": "2027-01-24",
-   "forecast": "2026-12-31",
+   "forecast": "2026-12-26",
    "hoursLeft": 24.5,
    "hoursDone": 2.5,
    "buffer": 5,
    "open": 6,
    "total": 8,
-   "slipDays": -24
+   "slipDays": -29
   },
   {
    "title": "Play production",
    "plan": "2027-01-30",
-   "forecast": "2027-01-09",
+   "forecast": "2027-01-06",
    "derived": "v0.1 + 14-day closed test",
-   "slipDays": -21
+   "slipDays": -24
   }
  ],
  "weeks": [
