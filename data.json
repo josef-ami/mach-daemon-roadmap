@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T18:59:47.149Z",
+ "generated": "2026-12-20T03:16:26.988Z",
  "today": "2026-12-20",
  "repo": "josef-ami/mach-daemon",
  "settings": {
@@ -996,9 +996,9 @@
    "late": false
   },
   {
-   "key": "Founder's 19 Dec list: column order Envelope · TOP · 0–100 · LEAN (bikes) · rest; peak lean on runs (peak_lean_deg, migration 20261219000700); a Garage rename or a Debrief vehicle change moves the runs (Logbook, Envelope, Debrief, leaderboard; run-….vehicle.json beside the run file, server vehicle renamed, rows sent again); magenta START ring on the Warm-up; ride tags Cruise · Push · Redline",
+   "key": "Founder's 19 Dec list: columns Envelope · TOP · 0–100 · LEAN (bikes) only; deleting a run deletes it on the server too (deleted.txt queue when offline); peak lean on runs (peak_lean_deg, migration 20261219000700); a Garage rename or a Debrief vehicle change moves the runs (Logbook, Envelope, Debrief, leaderboard; run-….vehicle.json beside the run file, server vehicle renamed, rows sent again); magenta START ring on the Warm-up; ride tags Cruise · Push · Redline",
    "number": null,
-   "title": "Founder's 19 Dec list: column order Envelope · TOP · 0–100 · LEAN (bikes) · rest; peak lean on runs (peak_lean_deg, migration 20261219000700); a Garage rename or a Debrief vehicle change moves the runs (Logbook, Envelope, Debrief, leaderboard; run-….vehicle.json beside the run file, server vehicle renamed, rows sent again); magenta START ring on the Warm-up; ride tags Cruise · Push · Redline",
+   "title": "Founder's 19 Dec list: columns Envelope · TOP · 0–100 · LEAN (bikes) only; deleting a run deletes it on the server too (deleted.txt queue when offline); peak lean on runs (peak_lean_deg, migration 20261219000700); a Garage rename or a Debrief vehicle change moves the runs (Logbook, Envelope, Debrief, leaderboard; run-….vehicle.json beside the run file, server vehicle renamed, rows sent again); magenta START ring on the Warm-up; ride tags Cruise · Push · Redline",
    "url": null,
    "release": null,
    "column": "done",
@@ -1006,10 +1006,21 @@
    "docStatus": "Done 19 Dec; corner times and wheelie angle not built",
    "budget": 0,
    "hoursLeft": 0,
-   "prs": [],
+   "prs": [
+    {
+     "number": 81,
+     "url": "https://github.com/josef-ami/mach-daemon/pull/81",
+     "merged": true
+    },
+    {
+     "number": 82,
+     "url": "https://github.com/josef-ami/mach-daemon/pull/82",
+     "merged": true
+    }
+   ],
    "openPRs": [],
    "labels": [],
-   "doneDate": null,
+   "doneDate": "2026-12-20",
    "plannedWeeks": [],
    "weekIndex": 99,
    "extra": true,
