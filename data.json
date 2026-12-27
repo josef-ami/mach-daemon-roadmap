@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-21T12:17:54.390Z",
- "today": "2026-12-21",
+ "generated": "2026-12-27T12:02:44.975Z",
+ "today": "2026-12-27",
  "repo": "josef-ami/mach-daemon",
  "settings": {
   "tz": "Asia/Dhaka",
@@ -14,10 +14,10 @@
   ]
  },
  "pace": {
-  "hoursPerDay": 7,
-  "hoursPerWeek": 49,
+  "hoursPerDay": 2.5,
+  "hoursPerWeek": 17.5,
   "windowStart": "2026-12-14",
-  "days": 8,
+  "days": 14,
   "perDay": [
    {
     "date": "2026-12-14",
@@ -49,6 +49,30 @@
    },
    {
     "date": "2026-12-21",
+    "hours": 0
+   },
+   {
+    "date": "2026-12-22",
+    "hours": 0
+   },
+   {
+    "date": "2026-12-23",
+    "hours": 0
+   },
+   {
+    "date": "2026-12-24",
+    "hours": 0
+   },
+   {
+    "date": "2026-12-25",
+    "hours": 0
+   },
+   {
+    "date": "2026-12-26",
+    "hours": 0
+   },
+   {
+    "date": "2026-12-27",
     "hours": 0
    }
   ],
@@ -118,7 +142,7 @@
   {
    "id": "week",
    "title": "This week",
-   "sub": "Week 1 (20–26 Dec): the phone side"
+   "sub": "Week 2 (27 Dec–2 Jan): Supabase"
   },
   {
    "id": "doing",
@@ -218,7 +242,7 @@
    "release": "v0.1 (public)",
    "column": "done",
    "why": [],
-   "docStatus": "Done 19 Dec; Supabase project live in Mumbai (ap-south-1, chosen by measured latency from Dhaka: ~40 ms vs Singapore ~53, Ireland ~170), all migrations in server/ applied. Sign-in and run sync built 19 Dec: Warm-up's Sync row → email → emailed code → handle; every run uploads after it stops (file to the private bucket, numbers, timed track, vehicle), \"only me\", retries without duplicates. 20 Dec: per-run visibility (Only me / Followers / Public) and spoof-review reasons on Debrief, opt-in boards waiver screen, privacy zones map screen",
+   "docStatus": "Done 19 Dec; Supabase project live in Mumbai (ap-south-1, chosen by measured latency from Dhaka: ~40 ms vs Singapore ~53, Ireland ~170), all migrations in server/ applied. Sign-in and run sync built 19 Dec: Warm-up's Sync row → email → emailed code → handle; every run uploads after it stops (numbers, timed track, vehicle; raw sensor file opt-in, off by default, >50 MB skipped, server refusals don't block other runs), \"only me\", retries without duplicates. 20 Dec: per-run visibility (Only me / Followers / Public) and spoof-review reasons on Debrief, opt-in boards waiver screen, privacy zones map screen. 27 Dec: numbers and track upload first; raw file made opt-in and non-blocking",
    "docBlock": "Backend (server/): schema, RLS, privacy-zone trimming, storage policies, tested on PostGIS; RunUpload on the phone side; visibility, waiver, privacy zones UI",
    "budget": 12,
    "hoursLeft": 0,
@@ -319,8 +343,8 @@
     "Week 3"
    ],
    "weekIndex": 2,
-   "forecastStart": "2026-12-21",
-   "forecastEnd": "2026-12-22",
+   "forecastStart": "2026-12-27",
+   "forecastEnd": "2026-12-28",
    "late": false
   },
   {
@@ -389,8 +413,8 @@
     "Week 3"
    ],
    "weekIndex": 2,
-   "forecastStart": "2026-12-21",
-   "forecastEnd": "2026-12-22",
+   "forecastStart": "2026-12-27",
+   "forecastEnd": "2026-12-29",
    "late": false
   },
   {
@@ -476,8 +500,8 @@
     "Week 4"
    ],
    "weekIndex": 0,
-   "forecastStart": "2026-12-21",
-   "forecastEnd": "2026-12-23",
+   "forecastStart": "2026-12-28",
+   "forecastEnd": "2027-01-02",
    "late": false
   },
   {
@@ -504,8 +528,8 @@
     "Week 4"
    ],
    "weekIndex": 3,
-   "forecastStart": "2026-12-23",
-   "forecastEnd": "2026-12-24",
+   "forecastStart": "2027-01-02",
+   "forecastEnd": "2027-01-04",
    "late": false
   },
   {
@@ -534,8 +558,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2026-12-23",
-   "forecastEnd": "2026-12-25",
+   "forecastStart": "2027-01-03",
+   "forecastEnd": "2027-01-06",
    "late": false
   },
   {
@@ -564,8 +588,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2026-12-24",
-   "forecastEnd": "2026-12-25",
+   "forecastStart": "2027-01-05",
+   "forecastEnd": "2027-01-07",
    "late": false
   },
   {
@@ -594,8 +618,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2026-12-24",
-   "forecastEnd": "2026-12-26",
+   "forecastStart": "2027-01-06",
+   "forecastEnd": "2027-01-08",
    "late": false
   },
   {
@@ -609,8 +633,8 @@
    "why": [
     "docs/15: part done"
    ],
-   "docStatus": "Done 19 Dec except the app screens (need designs)",
-   "docBlock": "Clubs with club boards: database side (v0.2, built early): anyone starts or joins a club, the owner removes members, no club posts; club_boards = the boards filtered to members",
+   "docStatus": "Done 19 Dec (27 Dec: club_distance + web join page) except the app screens (need designs)",
+   "docBlock": "Clubs with club boards: database side (v0.2, built early): anyone starts or joins a club, the owner removes members, no club posts; club_boards = the boards filtered to members; club_distance = opt-in total distance per club (off by default, runs stay private); web viewer club join page #/club/<id>",
    "budget": 8,
    "hoursLeft": 8,
    "prs": [],
@@ -624,8 +648,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2026-12-25",
-   "forecastEnd": "2026-12-27",
+   "forecastStart": "2027-01-07",
+   "forecastEnd": "2027-01-11",
    "late": false
   },
   {
@@ -652,8 +676,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2026-12-26",
-   "forecastEnd": "2026-12-27",
+   "forecastStart": "2027-01-10",
+   "forecastEnd": "2027-01-12",
    "late": false
   },
   {
@@ -680,8 +704,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2026-12-26",
-   "forecastEnd": "2026-12-28",
+   "forecastStart": "2027-01-12",
+   "forecastEnd": "2027-01-13",
    "late": false
   },
   {
@@ -759,7 +783,7 @@
    "url": "https://github.com/josef-ami/mach-daemon/issues/42",
    "issueState": "open",
    "release": "v0.1 (public)",
-   "column": "week",
+   "column": "backlog",
    "why": [],
    "docStatus": null,
    "docBlock": null,
@@ -777,8 +801,8 @@
     "Week 3"
    ],
    "weekIndex": 0,
-   "forecastStart": "2026-12-22",
-   "forecastEnd": "2026-12-24",
+   "forecastStart": "2027-01-01",
+   "forecastEnd": "2027-01-02",
    "late": false
   },
   {
@@ -1049,32 +1073,32 @@
    "title": "v0.1 (public)",
    "url": "https://github.com/josef-ami/mach-daemon/milestone/1",
    "plan": "2027-01-16",
-   "forecast": "2026-12-24",
+   "forecast": "2027-01-04",
    "hoursLeft": 18,
    "hoursDone": 38,
    "buffer": 12,
    "open": 5,
    "total": 15,
-   "slipDays": -23
+   "slipDays": -12
   },
   {
    "title": "v0.2",
    "url": "https://github.com/josef-ami/mach-daemon/milestone/2",
    "plan": "2027-01-24",
-   "forecast": "2026-12-28",
+   "forecast": "2027-01-13",
    "hoursLeft": 24.5,
    "hoursDone": 2.5,
    "buffer": 5,
    "open": 6,
    "total": 8,
-   "slipDays": -27
+   "slipDays": -11
   },
   {
    "title": "Play production",
    "plan": "2027-01-30",
-   "forecast": "2027-01-07",
+   "forecast": "2027-01-18",
    "derived": "v0.1 + 14-day closed test",
-   "slipDays": -23
+   "slipDays": -12
   }
  ],
  "weeks": [
@@ -1143,7 +1167,7 @@
    ]
   }
  ],
- "currentWeek": "Week 1",
+ "currentWeek": "Week 2",
  "macWeekends": [
   {
    "start": "2026-12-25",
