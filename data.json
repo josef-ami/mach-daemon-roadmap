@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T12:02:44.975Z",
- "today": "2026-12-27",
+ "generated": "2026-12-30T05:34:59.758Z",
+ "today": "2026-12-30",
  "repo": "josef-ami/mach-daemon",
  "settings": {
   "tz": "Asia/Dhaka",
@@ -14,10 +14,10 @@
   ]
  },
  "pace": {
-  "hoursPerDay": 2.5,
-  "hoursPerWeek": 17.5,
+  "hoursPerDay": 2.19,
+  "hoursPerWeek": 15.3,
   "windowStart": "2026-12-14",
-  "days": 14,
+  "days": 17,
   "perDay": [
    {
     "date": "2026-12-14",
@@ -73,6 +73,18 @@
    },
    {
     "date": "2026-12-27",
+    "hours": 0
+   },
+   {
+    "date": "2026-12-28",
+    "hours": 0
+   },
+   {
+    "date": "2026-12-29",
+    "hours": 0
+   },
+   {
+    "date": "2026-12-30",
     "hours": 0
    }
   ],
@@ -343,8 +355,8 @@
     "Week 3"
    ],
    "weekIndex": 2,
-   "forecastStart": "2026-12-27",
-   "forecastEnd": "2026-12-28",
+   "forecastStart": "2026-12-30",
+   "forecastEnd": "2026-12-31",
    "late": false
   },
   {
@@ -413,8 +425,8 @@
     "Week 3"
    ],
    "weekIndex": 2,
-   "forecastStart": "2026-12-27",
-   "forecastEnd": "2026-12-29",
+   "forecastStart": "2026-12-30",
+   "forecastEnd": "2027-01-01",
    "late": false
   },
   {
@@ -500,8 +512,8 @@
     "Week 4"
    ],
    "weekIndex": 0,
-   "forecastStart": "2026-12-28",
-   "forecastEnd": "2027-01-02",
+   "forecastStart": "2026-12-31",
+   "forecastEnd": "2027-01-05",
    "late": false
   },
   {
@@ -528,8 +540,8 @@
     "Week 4"
    ],
    "weekIndex": 3,
-   "forecastStart": "2027-01-02",
-   "forecastEnd": "2027-01-04",
+   "forecastStart": "2027-01-05",
+   "forecastEnd": "2027-01-08",
    "late": false
   },
   {
@@ -558,8 +570,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2027-01-03",
-   "forecastEnd": "2027-01-06",
+   "forecastStart": "2027-01-07",
+   "forecastEnd": "2027-01-10",
    "late": false
   },
   {
@@ -588,8 +600,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2027-01-05",
-   "forecastEnd": "2027-01-07",
+   "forecastStart": "2027-01-09",
+   "forecastEnd": "2027-01-11",
    "late": false
   },
   {
@@ -618,8 +630,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2027-01-06",
-   "forecastEnd": "2027-01-08",
+   "forecastStart": "2027-01-10",
+   "forecastEnd": "2027-01-13",
    "late": false
   },
   {
@@ -648,8 +660,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2027-01-07",
-   "forecastEnd": "2027-01-11",
+   "forecastStart": "2027-01-12",
+   "forecastEnd": "2027-01-16",
    "late": false
   },
   {
@@ -676,8 +688,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2027-01-10",
-   "forecastEnd": "2027-01-12",
+   "forecastStart": "2027-01-15",
+   "forecastEnd": "2027-01-18",
    "late": false
   },
   {
@@ -704,8 +716,8 @@
     "v0.2"
    ],
    "weekIndex": 4,
-   "forecastStart": "2027-01-12",
-   "forecastEnd": "2027-01-13",
+   "forecastStart": "2027-01-17",
+   "forecastEnd": "2027-01-19",
    "late": false
   },
   {
@@ -801,8 +813,8 @@
     "Week 3"
    ],
    "weekIndex": 0,
-   "forecastStart": "2027-01-01",
-   "forecastEnd": "2027-01-02",
+   "forecastStart": "2027-01-04",
+   "forecastEnd": "2027-01-06",
    "late": false
   },
   {
@@ -1073,32 +1085,32 @@
    "title": "v0.1 (public)",
    "url": "https://github.com/josef-ami/mach-daemon/milestone/1",
    "plan": "2027-01-16",
-   "forecast": "2027-01-04",
+   "forecast": "2027-01-08",
    "hoursLeft": 18,
    "hoursDone": 38,
    "buffer": 12,
    "open": 5,
    "total": 15,
-   "slipDays": -12
+   "slipDays": -8
   },
   {
    "title": "v0.2",
    "url": "https://github.com/josef-ami/mach-daemon/milestone/2",
    "plan": "2027-01-24",
-   "forecast": "2027-01-13",
+   "forecast": "2027-01-19",
    "hoursLeft": 24.5,
    "hoursDone": 2.5,
    "buffer": 5,
    "open": 6,
    "total": 8,
-   "slipDays": -11
+   "slipDays": -5
   },
   {
    "title": "Play production",
    "plan": "2027-01-30",
-   "forecast": "2027-01-18",
+   "forecast": "2027-01-22",
    "derived": "v0.1 + 14-day closed test",
-   "slipDays": -12
+   "slipDays": -8
   }
  ],
  "weeks": [
